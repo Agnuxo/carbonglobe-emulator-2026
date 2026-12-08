@@ -1,0 +1,62 @@
+{
+  "scope": "Actual saved-weight inference from release/models/boosters, with no stored prediction arrays in the model directory",
+  "all_match_1e_minus_6": true,
+  "comparisons": {
+    "L_map": {
+      "shape": [
+        2,
+        6171,
+        15,
+        2
+      ],
+      "maximum_absolute_difference": 2.6645352591003757e-15,
+      "maximum_absolute_difference_normalized": 2.6156205393931836e-16,
+      "mean_squared_difference": 4.472920442736841e-34,
+      "exact_array_match": false,
+      "matches_tolerance": true,
+      "tolerance": 1e-06
+    },
+    "L2_map": {
+      "shape": [
+        2,
+        6171,
+        15,
+        2
+      ],
+      "maximum_absolute_difference": 0.0,
+      "maximum_absolute_difference_normalized": 0.0,
+      "mean_squared_difference": 0.0,
+      "exact_array_match": true,
+      "matches_tolerance": true,
+      "tolerance": 1e-06
+    },
+    "L3_aff": {
+      "shape": [
+        2,
+        6171,
+        15,
+        2
+      ],
+      "maximum_absolute_difference": 0.0,
+      "maximum_absolute_difference_normalized": 0.0,
+      "mean_squared_difference": 0.0,
+      "exact_array_match": true,
+      "matches_tolerance": true,
+      "tolerance": 1e-06
+    },
+    "L3_nc": {
+      "shape": [
+        2,
+        6171,
+        15,
+        2
+      ],
+      "maximum_absolute_difference": 0.0,
+      "maximum_absolute_difference_normalized": 0.0,
+      "mean_squared_difference": 0.0,
+      "exact_array_match": true,
+      "matches_tolerance": true,
+      "tolerance": 1e-06
+    }
+  }
+}
