@@ -1,0 +1,26 @@
+{
+  "scope": "Full-file SHA256 comparison with the original server's unchanged training cache (mtime before original ensemble job)",
+  "files": {
+    "train_y0.npy": {
+      "original_sha256": "d5df188efe66564a56162c91cf2f772c17800a8b08ece55ba44f9544a3d78654",
+      "restoration_sha256": "d5df188efe66564a56162c91cf2f772c17800a8b08ece55ba44f9544a3d78654",
+      "exact_bytes": true
+    },
+    "train_ydec.npy": {
+      "original_sha256": "f66fb9b6c11dc086753aa0c34f5d5d103b09808004fc7511b8e9e240386f8a5a",
+      "restoration_sha256": "f66fb9b6c11dc086753aa0c34f5d5d103b09808004fc7511b8e9e240386f8a5a",
+      "exact_bytes": true
+    },
+    "train_xann.npy": {
+      "original_sha256": "c2d77a33e9c7347d0bc5c1c1f33347a2103770486b710cae32f00820fdc5a05b",
+      "restoration_sha256": "c2d77a33e9c7347d0bc5c1c1f33347a2103770486b710cae32f00820fdc5a05b",
+      "exact_bytes": true
+    },
+    "data_stats.npz": {
+      "original_sha256": "184d155ed87b3e2a4f9a8b3980f2dd6e3646cb84d84f8221f5fa4374915134d2",
+      "restoration_sha256": "184d155ed87b3e2a4f9a8b3980f2dd6e3646cb84d84f8221f5fa4374915134d2",
+      "exact_bytes": true
+    }
+  },
+  "all_exact": true
+}

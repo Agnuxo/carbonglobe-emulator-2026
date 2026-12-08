@@ -1,0 +1,6 @@
+{
+  "portable_cpu_returncode": 0,
+  "portable_cpu_site_count_per_scenario": 2,
+  "alternate_mission_lock_rejected_before_torch_import": true,
+  "alternate_lock_returncode": 1
+}

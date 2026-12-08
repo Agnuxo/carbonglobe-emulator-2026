@@ -1,0 +1,40 @@
+{
+  "seed": 2,
+  "model": "ens_s2.pt",
+  "sha256": "192ecb021633244ce18e30a658506415ac6fbdce75e4a48bb0eeeeb9a7761cbe",
+  "checkpoint_tensor_roundtrip_exact": true,
+  "seconds": 681.9128095150081,
+  "raw": {
+    "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s2_raw.npy",
+    "reference_sha256": "811463b550fce20b9218599bef9de042a2918ae1be047516f9366d0841d5e8a2",
+    "maximum_absolute_difference": 7.792520423790773,
+    "mean_squared_difference": 0.07263542555773711,
+    "tolerance": 1e-06,
+    "matches_tolerance": false,
+    "exact_array_match": false
+  },
+  "stationary": {
+    "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s2_stat.npy",
+    "reference_sha256": "593ad9744f1f6b35bd139991dde7fb7359b75bbaeedf6d1a5572dd6c00314558",
+    "maximum_absolute_difference": 9.160361388430037,
+    "mean_squared_difference": 0.08187637803035036,
+    "tolerance": 1e-06,
+    "matches_tolerance": false,
+    "exact_array_match": false
+  },
+  "recipe": {
+    "hidden": 512,
+    "depth": 3,
+    "input_features": 144,
+    "outputs": 7,
+    "epochs": 24,
+    "teacher_forcing_epochs": 12,
+    "chunk": 96,
+    "sites": 54152,
+    "learning_rate": 0.002,
+    "weight_decay": 0.0001,
+    "gradient_norm_limit": 1.0,
+    "schedule": "OneCycleLR",
+    "pct_start": 0.15
+  }
+}
