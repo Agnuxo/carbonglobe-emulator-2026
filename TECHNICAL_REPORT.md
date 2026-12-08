@@ -1,8 +1,8 @@
 # An unfitted anchor, a rollout-trained emulator, and a leaderboard-chosen blend: emulating ED year-40 forest state under scenario shift
 
 **Technical report — IEEE BigData Cup 2026, AI Emulation Challenge (CarbonGlobe)**
-Francisco Angulo de Lafuente (independent researcher, Madrid, Spain) · GitHub [@Agnuxo1](https://github.com/Agnuxo1)
-Code: https://github.com/Agnuxo1/carbonglobe-emulator-2026 (MIT)
+Francisco Angulo de Lafuente (independent researcher, Madrid, Spain) · GitHub [@Agnuxo](https://github.com/Agnuxo)
+Code: https://github.com/Agnuxo/carbonglobe-emulator-2026 (MIT)
 Version of this report: 2026-10-31. Competition open until 2026-11-16 05:00 UTC.
 
 ---
