@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "task": "Read-only provenance audit of actual statistics and SSP initial-state caches",
+  "status": "statistics_and_windows_clone_identity_verified_original_npz_chain_unverified",
+  "python_interpreter": "/srv/ai-data-250-a/ieee-carbon/.venv/bin/python",
+  "arrays_changed": false,
+  "models_trained": false,
+  "new_downloads": false,
+  "variable_order": [
+    "height",
+    "agb",
+    "soil",
+    "lai",
+    "gpp",
+    "npp",
+    "rh"
+  ],
+  "statistics": {
+    "clone_path": "/srv/ai-data-250-a/ieee-carbon/data/data_stats.npz",
+    "windows_path": "E:/carbonglobe/data_stats.npz",
+    "sha256": "184d155ed87b3e2a4f9a8b3980f2dd6e3646cb84d84f8221f5fa4374915134d2",
+    "windows_clone_byte_identity": true,
+    "keys": [
+      "x_mean",
+      "x_std",
+      "y_mean",
+      "y_std"
+    ],
+    "y_mean": [
+      10.90644536259053,
+      3.395674394279066,
+      6.242139948557089,
+      1.8826917351588512,
+      1.081002577360941,
+      0.5233871730399599,
+      0.48900014023500743
+    ],
+    "y_std": [
+      10.370706094764643,
+      5.240911803357623,
+      6.250173511784996,
+      2.172708253548341,
+      1.483502092489242,
+      0.7245950328567522,
+      0.6250753432850354
+    ],
+    "y_mean_shape": [
+      7
+    ],
+    "y_std_shape": [
+      7
+    ],
+    "x_mean_shape": [
+      136
+    ],
+    "x_std_shape": [
+      136
+    ],
+    "dtype": "float64",
+    "historical_z_score_slope": [
+      0.09642544980569637,
+      0.19080649274430894
+    ],
+    "historical_z_score_offset": [
+      -1.051658899869043,
+      -0.6479167216740442
+    ],
+    "historical_mean_scale_slope": [
+      0.09168890199826547,
+      0.2944923110663293
+    ],
+    "community_stored_from_physical_slope": [
+      0.876341,
+      0.876
+    ],
+    "community_stored_from_physical_offset": [
+      -0.900947,
+      -0.401412
+    ],
+    "offset_difference_community_minus_zscore": [
+      0.150711899869043,
+      0.24650472167404425
+    ]
+  },
+  "caches": [
+    {
+      "scenario": "ssp126",
+      "clone_path": "/srv/ai-data-250-a/ieee-carbon/data/ssp126_test_y0.npy",
+      "windows_path": "E:/ai-emulation-work/ssp126_test_y0.npy",
+      "sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+      "windows_clone_byte_identity": true,
+      "size_bytes": 2591948,
+      "shape": [
+        6171,
+        15,
+        7
+      ],
+      "dtype": "float32",
+      "min_by_variable": [
+        -0.9009469747543335,
+        -0.40141212940216064,
+        -0.5323946475982666,
+        0.11793764680624008,
+        -0.49128901958465576,
+        -0.6563313007354736,
+        0.08465618640184402
+      ],
+      "max_by_variable": [
+        29.77055549621582,
+        23.00206184387207,
+        48.98307800292969,
+        9.47575569152832,
+        5.891685962677002,
+        2.9193973541259766,
+        3.778824806213379
+      ]
+    },
+    {
+      "scenario": "ssp585",
+      "clone_path": "/srv/ai-data-250-a/ieee-carbon/data/ssp585_test_y0.npy",
+      "windows_path": "E:/ai-emulation-work/ssp585_test_y0.npy",
+      "sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+      "windows_clone_byte_identity": true,
+      "size_bytes": 2591948,
+      "shape": [
+        6171,
+        15,
+        7
+      ],
+      "dtype": "float32",
+      "min_by_variable": [
+        -0.9009469747543335,
+        -0.40141212940216064,
+        -0.5323946475982666,
+        0.11793764680624008,
+        0.22177289426326752,
+        -0.019534137099981308,
+        0.08465618640184402
+      ],
+      "max_by_variable": [
+        29.77055549621582,
+        23.023849487304688,
+        49.26145553588867,
+        10.721003532409668,
+        7.119513034820557,
+        3.5365843772888184,
+        3.137857437133789
+      ]
+    }
+  ],
+  "pipeline_evidence": [
+    {
+      "path": "D:/PROJECTS/carbonglobe-emulator-2026/src/unpack_test.py",
+      "finding": "Copies each NPY member from the scenario NPZ to WORK/<scenario>_<member> with shutil.copyfileobj. No numerical transformation. Existing output files are skipped without revalidation."
+    },
+    {
+      "path": "D:/PROJECTS/carbonglobe-emulator-2026/src/build_features.py",
+      "finding": "Alternative build_test() reads z['test_y0'] and saves a float32 cast to a DIFFERENT naming convention: test_y0_<scenario>.npy. No affine transformation."
+    },
+    {
+      "path": "D:/PROJECTS/carbonglobe-emulator-2026/src/build_test_features.py",
+      "finding": "Aggregates forcing inputs only; does not rewrite initial-state arrays."
+    },
+    {
+      "path": "D:/PROJECTS/carbonglobe-emulator-2026/src/dataset.py",
+      "finding": "Constructs age/profile features from supplied y0. Does not decode SSP state or write the SSP cache."
+    },
+    {
+      "path": "D:/PROJECTS/carbonglobe-emulator-2026/servidor/preparar_datos.py",
+      "finding": "Extracts a TAR of prepared arrays and verifies expected sizes; no state normalization."
+    },
+    {
+      "path": "/srv/ai-data-250-a/ieee-carbon/src/mission.py",
+      "finding": "Prediction reads data/<scenario>_test_y0.npy with mmap_mode='r' and passes it directly into features_for_sites. No affine decoding in the inspected prediction path."
+    },
+    {
+      "path": "D:/PROJECTS/carbonglobe-emulator-2026/src/transfer_experiment_20261113.py",
+      "finding": "Separate, explicitly named community_affine inference branch decodes only height/AGB in memory; this does not establish the decoder as organizer-certified."
+    }
+  ],
+  "original_archive_check": {
+    "original_scenario_npz_found": false,
+    "official_npz_member_hash_compared": false,
+    "limited_locations_inspected": [
+      "E:/ai-emulation-work",
+      "E:/ai-emulation-data",
+      "E:/carbonglobe"
+    ],
+    "misleading_zip_path": "E:/ai-emulation-work/ieee-bigdata-cup-2026-ai-emulation-challenge.zip",
+    "actual_zip_contents": [
+      "ieee-bigdata-cup-2026-ai-emulation-challenge-publicleaderboard-2026-10-30T12:37:29.csv"
+    ],
+    "limitation": "Source-code semantics and Windows/clone identity do not prove equality to the original downloaded NPZ member. Do not attribute the discrepancy conclusively to the organizers."
+  },
+  "interpretation": {
+    "ordinary_historical_zscore_explains_community_affine": false,
+    "mean_scaling_explains_community_affine": false,
+    "windows_to_clone_numeric_transformation_excluded_by_hash": true,
+    "prior_preparation_transformation_fully_excluded": false,
+    "official_ssp_encoding_resolved": false,
+    "community_decoder_status": "Empirical hypothesis, not derived from this statistics file and not organizer-certified"
+  },
+  "official_code_reference": "https://github.com/zhwang0/carbon-globe/blob/a99036367b76a2a7c738bc0e8530a5e57415c2dc/Informer-Transformer/data/data_loader.py",
+  "community_reference": "https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060",
+  "receipt_written_utc": "2026-11-13T14:09:52Z",
+  "inspection_date_utc": "2026-11-13"
+}
