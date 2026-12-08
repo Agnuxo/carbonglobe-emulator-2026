@@ -1,0 +1,29 @@
+{
+  "status": "STARTED",
+  "started_utc": "2026-11-13T15:05:09.384936+00:00",
+  "script_sha256": "7f3dae785d6cd954da9a90285e446c7bd36d612c336e2a5c8f56da5b621f573d",
+  "specification_sha256": "7327a3093232eab8237a49b99c1ffa2d3743dde9dd24db11bd91ae48487bb8db",
+  "fixed_tolerance": 1e-05,
+  "representation_dimensions": 112,
+  "address_space_limit_bytes": 4294967296,
+  "maximum_seconds": 600,
+  "numerical_threads": 2,
+  "python": "3.13.5",
+  "numpy": "2.5.4",
+  "threadpoolctl": "3.8.0",
+  "thread_pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "/srv/ai-data-250-a/ieee-carbon/.venv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "inputs": {},
+  "populations": {},
+  "searches": {}
+}
