@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "target_year": 40,
+  "month_index": 11,
+  "raw_source_comparison": true,
+  "cache_sha256": "f66fb9b6c11dc086753aa0c34f5d5d103b09808004fc7511b8e9e240386f8a5a",
+  "maximum_absolute_difference": 0.0,
+  "tolerance": 1e-06,
+  "raw_source_files": [
+    "E:\\carbonglobe\\glob_Y001.npy",
+    "E:\\carbonglobe\\glob_Y010.npy",
+    "E:\\carbonglobe\\glob_Y020.npy",
+    "E:\\carbonglobe\\glob_Y030.npy",
+    "E:\\carbonglobe\\glob_Y050.npy",
+    "E:\\carbonglobe\\glob_Y070.npy",
+    "E:\\carbonglobe\\glob_Y100.npy",
+    "E:\\carbonglobe\\glob_Y150.npy",
+    "E:\\carbonglobe\\glob_Y200.npy",
+    "E:\\carbonglobe\\glob_Y250.npy",
+    "E:\\carbonglobe\\glob_Y300.npy",
+    "E:\\carbonglobe\\glob_Y350.npy",
+    "E:\\carbonglobe\\glob_Y400.npy",
+    "E:\\carbonglobe\\glob_Y450.npy",
+    "E:\\carbonglobe\\glob_Y500.npy"
+  ],
+  "sampling": "All 54152 sites and all 15 ages; both height and aboveground biomass",
+  "source_receipt": "target_month_audit.json",
+  "source_receipt_sha256": "9b22c82428d18ec9b22eadd2638843984539996628150c8f9b74dbf01fdf4106",
+  "clone_cache_sha256_independently_verified": true
+}
