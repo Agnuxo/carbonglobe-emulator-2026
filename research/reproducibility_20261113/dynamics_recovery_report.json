@@ -1,0 +1,203 @@
+{
+  "environment": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "numpy": "2.5.4",
+    "gpu_name": "NVIDIA GeForce RTX 3080",
+    "gpu_uuid": "GPU-d60d12af-82b8-9913-7a5e-1177e774dafa",
+    "historical_torch": "2.14.1+cu130",
+    "historical_runtime_scope": "NN seeds 2/3/4 job log; original HRC runtime not independently confirmed.",
+    "precision": {
+      "allow_tf32_matmul": false,
+      "allow_tf32_cudnn": true,
+      "float32_matmul_precision": "highest",
+      "deterministic_algorithms": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cublas_workspace_config": null
+    },
+    "chunks": {
+      "neural": 96,
+      "reservoir": 120
+    },
+    "torch_version_matches_historical": false,
+    "sources_sha256": {
+      "dataset.py": "7ddbb0d3a522e79c1b76cafe4d7d11d20c53aea23b2f9ebe3d8475f42023cf4a",
+      "hrc_onestep.py": "0555cbe103385974564d69aa85eaaec40ab07a56ecb85ea0ec5558532fdea32d",
+      "common.py": "521fa79880e3f60d6298b52e9b8e1244b05cc5b7235748ca909508ee24aa2266",
+      "nn_onestep.py": "b5daad9b5522b9b3cb778169b0402bcc0ea0296e548673b378f2555d460c724d"
+    },
+    "reservoir_package_sha256": {
+      "holographic_reservoir/__init__.py": "5e2b93c7d8ab79b7bc4f37ab6db06b6243f456af0f0efa12a7d4bfdc83e408d2",
+      "holographic_reservoir/arc_contract.py": "f8bf49c4ed7baaa38e07470c2e16e1d0c83b39aae0cf8e74374a5c4d6b9003db",
+      "holographic_reservoir/arc_solver.py": "b4f01f2e16b7336b62fe1a6c54b0f76dae5d04c00ee34dc7b6a48cd353e1eb04",
+      "holographic_reservoir/backends.py": "2a7ff2b617cfc721240e0cfc8d7d529a66572d50462d03aa75296ccf67bebc8b",
+      "holographic_reservoir/cli.py": "2d706a2b0e9cd81d8886a951b368398ffc4eae79cc06dcf4fc434321355f75ec",
+      "holographic_reservoir/model.py": "b1dcb8c5090bcd7b765c20eb4cec77393bdfdb82b42debdffe5f8e864a4e6c07"
+    },
+    "input_data_sha256": {
+      "bad_channels.json": "e378c9acb42acb5c1cb04fb7a5823e716e3b8093081340c1f8865b6dfb78a329",
+      "data_stats.npz": "184d155ed87b3e2a4f9a8b3980f2dd6e3646cb84d84f8221f5fa4374915134d2",
+      "ssp126_test_y0.npy": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+      "ssp585_test_y0.npy": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+      "test_xann_ssp126.npy": "1ec0136c9168c8cc3c93ce6c8fbbb342b8f94826bc55d8466ea8793f8507f7d3",
+      "test_xann_ssp585.npy": "70b8eb3eb4d7efb0108bd780161d47250f80323a6fb5483fbf21ce7d5c13723d",
+      "train_xann.npy": "c2d77a33e9c7347d0bc5c1c1f33347a2103770486b710cae32f00820fdc5a05b",
+      "train_y0.npy": "d5df188efe66564a56162c91cf2f772c17800a8b08ece55ba44f9544a3d78654",
+      "train_ydec.npy": "f66fb9b6c11dc086753aa0c34f5d5d103b09808004fc7511b8e9e240386f8a5a"
+    },
+    "runner_sha256": "2c11895162a07fce26d3ab57875a2450e868329d0c23810fc6d453625ae82183",
+    "note": "Same recipe is not an identity guarantee across hardware, kernels or versions."
+  },
+  "neural": [
+    {
+      "seed": 2,
+      "model": "ens_s2.pt",
+      "sha256": "8932fc448925f26d7a8102a70ff8b76779bb003fc234600a1f6c9b0a3f487a34",
+      "checkpoint_tensor_roundtrip_exact": true,
+      "seconds": 594.6615625280101,
+      "raw": {
+        "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s2_raw.npy",
+        "reference_sha256": "811463b550fce20b9218599bef9de042a2918ae1be047516f9366d0841d5e8a2",
+        "maximum_absolute_difference": 8.038077651163343,
+        "mean_squared_difference": 0.08081206912102491,
+        "tolerance": 1e-06,
+        "matches_tolerance": false,
+        "exact_array_match": false
+      },
+      "stationary": {
+        "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s2_stat.npy",
+        "reference_sha256": "593ad9744f1f6b35bd139991dde7fb7359b75bbaeedf6d1a5572dd6c00314558",
+        "maximum_absolute_difference": 9.491598333298837,
+        "mean_squared_difference": 0.08458953282834626,
+        "tolerance": 1e-06,
+        "matches_tolerance": false,
+        "exact_array_match": false
+      },
+      "recipe": {
+        "hidden": 512,
+        "depth": 3,
+        "input_features": 144,
+        "outputs": 7,
+        "epochs": 24,
+        "teacher_forcing_epochs": 12,
+        "chunk": 96,
+        "sites": 54152,
+        "learning_rate": 0.002,
+        "weight_decay": 0.0001,
+        "gradient_norm_limit": 1.0,
+        "schedule": "OneCycleLR",
+        "pct_start": 0.15
+      }
+    },
+    {
+      "seed": 3,
+      "model": "ens_s3.pt",
+      "sha256": "c1b48646b3772568ab48b43a6f08cca7be3ec55b12d44260181a40db5c8f8310",
+      "checkpoint_tensor_roundtrip_exact": true,
+      "seconds": 797.2935187910043,
+      "raw": {
+        "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s3_raw.npy",
+        "reference_sha256": "baa754d95fdb763fc4a88fa7871985e8f5b7cf1190356a45f753d3ee5d7eb6ce",
+        "maximum_absolute_difference": 12.204374127044142,
+        "mean_squared_difference": 0.10899496133322498,
+        "tolerance": 1e-06,
+        "matches_tolerance": false,
+        "exact_array_match": false
+      },
+      "stationary": {
+        "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s3_stat.npy",
+        "reference_sha256": "5738201575c1c6394d3dba7fadddfee85419617006c7ef1c25b78e9ee28ec47e",
+        "maximum_absolute_difference": 12.204374127044142,
+        "mean_squared_difference": 0.1038422286730052,
+        "tolerance": 1e-06,
+        "matches_tolerance": false,
+        "exact_array_match": false
+      },
+      "recipe": {
+        "hidden": 512,
+        "depth": 3,
+        "input_features": 144,
+        "outputs": 7,
+        "epochs": 24,
+        "teacher_forcing_epochs": 12,
+        "chunk": 96,
+        "sites": 54152,
+        "learning_rate": 0.002,
+        "weight_decay": 0.0001,
+        "gradient_norm_limit": 1.0,
+        "schedule": "OneCycleLR",
+        "pct_start": 0.15
+      }
+    },
+    {
+      "seed": 4,
+      "model": "ens_s4.pt",
+      "sha256": "a178b4ff103396bc8b653878d833d7d2b088bd582b848de4351c8f3890acc08e",
+      "checkpoint_tensor_roundtrip_exact": true,
+      "seconds": 817.5288375079981,
+      "raw": {
+        "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s4_raw.npy",
+        "reference_sha256": "ca4767a5993c41e351d74114990b1f4ec20b420790281f70c2b3310bfe441cdb",
+        "maximum_absolute_difference": 10.31641005014923,
+        "mean_squared_difference": 0.05634483672640965,
+        "tolerance": 1e-06,
+        "matches_tolerance": false,
+        "exact_array_match": false
+      },
+      "stationary": {
+        "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/ens_s4_stat.npy",
+        "reference_sha256": "46c211d2140abb745310deb984ce8b7c17553cac9b31f1e315ab5cc3fec42d16",
+        "maximum_absolute_difference": 10.296407202699317,
+        "mean_squared_difference": 0.0759452112342741,
+        "tolerance": 1e-06,
+        "matches_tolerance": false,
+        "exact_array_match": false
+      },
+      "recipe": {
+        "hidden": 512,
+        "depth": 3,
+        "input_features": 144,
+        "outputs": 7,
+        "epochs": 24,
+        "teacher_forcing_epochs": 12,
+        "chunk": 96,
+        "sites": 54152,
+        "learning_rate": 0.002,
+        "weight_decay": 0.0001,
+        "gradient_norm_limit": 1.0,
+        "schedule": "OneCycleLR",
+        "pct_start": 0.15
+      }
+    }
+  ],
+  "reservoir": {
+    "model": "S03_hrc_n400.npz",
+    "sha256": "002e9f0aaad05f99b976890640864ff455d7220e8b91da57f7d86e1a42468ae0",
+    "seconds": 77.5186244869983,
+    "samples": 32491200,
+    "checkpoint_tensor_roundtrip_exact": true,
+    "historical_comparison": {
+      "reference": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/dynamics_references/S03_hrc_n400.npy",
+      "reference_sha256": "74def6225ef51963b983b2b7fa1be1edb3d3df2b2ce0cc64255073ad6f3e1efe",
+      "maximum_absolute_difference": 0.00027109057532420655,
+      "mean_squared_difference": 6.204931508090514e-10,
+      "tolerance": 1e-06,
+      "matches_tolerance": false,
+      "exact_array_match": false
+    },
+    "recipe": {
+      "size": 400,
+      "seed": 0,
+      "spectral_radius": 0.9,
+      "leak": 0.3,
+      "ridge": 10.0,
+      "chunk": 120,
+      "square_features": false,
+      "sites": 54152,
+      "year_first": 1,
+      "year_last": 40
+    }
+  },
+  "status": "complete"
+}

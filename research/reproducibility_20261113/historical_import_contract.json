@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "cwd": "/srv/ai-data-250-a/ieee-carbon",
+  "torch": "2.14.1+cu130",
+  "cuda_visible_devices": "",
+  "gpu_initialized": false,
+  "modules": {
+    "common": {
+      "loaded_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/common.py",
+      "loaded_sha256": "521fa79880e3f60d6298b52e9b8e1244b05cc5b7235748ca909508ee24aa2266",
+      "expected_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/common.py",
+      "expected_sha256": "521fa79880e3f60d6298b52e9b8e1244b05cc5b7235748ca909508ee24aa2266",
+      "same_file": true,
+      "same_bytes": true
+    },
+    "dataset": {
+      "loaded_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/dataset.py",
+      "loaded_sha256": "7ddbb0d3a522e79c1b76cafe4d7d11d20c53aea23b2f9ebe3d8475f42023cf4a",
+      "expected_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/dataset.py",
+      "expected_sha256": "7ddbb0d3a522e79c1b76cafe4d7d11d20c53aea23b2f9ebe3d8475f42023cf4a",
+      "same_file": true,
+      "same_bytes": true
+    },
+    "nn_onestep": {
+      "loaded_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/nn_onestep.py",
+      "loaded_sha256": "b5daad9b5522b9b3cb778169b0402bcc0ea0296e548673b378f2555d460c724d",
+      "expected_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/nn_onestep.py",
+      "expected_sha256": "b5daad9b5522b9b3cb778169b0402bcc0ea0296e548673b378f2555d460c724d",
+      "same_file": true,
+      "same_bytes": true
+    },
+    "hrc_onestep": {
+      "loaded_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/hrc_onestep.py",
+      "loaded_sha256": "0555cbe103385974564d69aa85eaaec40ab07a56ecb85ea0ec5558532fdea32d",
+      "expected_file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/hrc_onestep.py",
+      "expected_sha256": "0555cbe103385974564d69aa85eaaec40ab07a56ecb85ea0ec5558532fdea32d",
+      "same_file": true,
+      "same_bytes": true
+    }
+  },
+  "cwd_src_common_exists": false,
+  "cwd_src_dataset_exists": false,
+  "runner_sha256": "2c11895162a07fce26d3ab57875a2450e868329d0c23810fc6d453625ae82183"
+}
