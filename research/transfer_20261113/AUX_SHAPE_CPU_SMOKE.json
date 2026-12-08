@@ -1,0 +1,41 @@
+{
+  "recorded_at_utc": "2026-11-13T14:15:23.990Z",
+  "source_sha256": "5684f74e7254d045249b68bcec4d0fa889caf4ad50867c7b48e690f16483350c",
+  "parent_sha256": "230680807f1ec9a3ccd89c8739ac149284cb5c1b5eaa5b11707fcbd213fa2905",
+  "source_hash_verified_on": [
+    "Windows repository",
+    "Linux clone"
+  ],
+  "process_id": 50120,
+  "passed": true,
+  "device": "cpu",
+  "gpu_used": false,
+  "plan_prepared": false,
+  "active_profile_affine_invariance_max_abs": 0,
+  "expected_resolution_induced_flag_changes": 5,
+  "target_decoder_roundtrip_max_abs": 0.000003814697265625,
+  "target_decoder_roundtrip_tolerance": {
+    "atol": 0.000001,
+    "rtol": 0.000001
+  },
+  "auxiliary_decoder_bit_exact": true,
+  "invalid_cases_rejected": 5,
+  "checks": [
+    "variable-major order",
+    "range [0,1]",
+    "constant profiles",
+    "8ULP boundary",
+    "9ULP active profile",
+    "zero/subnormal spacing",
+    "float32 maximum spacing fallback",
+    "positive-affine active-profile invariance",
+    "documented flag non-invariance",
+    "nonfinite and overflow rejection",
+    "exact parent 36-feature prefix",
+    "target decoder roundtrip",
+    "auxiliary decoder bit-exact preservation",
+    "decoder input immutability",
+    "CPU checkpoint exact reload"
+  ],
+  "independent_review": "The researcher reviewed auxiliary_shape, decode_initial_state, smoke and the scenario-level decoding caller against the agreed contract; no numerical blocker was found for real float32 arrays."
+}

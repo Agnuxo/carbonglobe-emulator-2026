@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-13",
+  "status": "CPU_VERIFIED_GPU_BENCHMARK_PENDING",
+  "source_sha256": "230680807f1ec9a3ccd89c8739ac149284cb5c1b5eaa5b11707fcbd213fa2905",
+  "windows_source": "D:/PROJECTS/carbonglobe-emulator-2026/src/transfer_experiment_20261113.py",
+  "clone_source": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/transfer_experiment_20261113.py",
+  "original_service_modified": false,
+  "gpu_training_started": false,
+  "official_submission_performed": false,
+  "input_audit": {
+    "train_height_min": 0,
+    "train_agb_min": 0,
+    "test_height_min": -0.9009469747543335,
+    "test_agb_min": -0.40141212940216064,
+    "historical_mission_state_decoder": "none; raw initial state enters features and anchor",
+    "community_decoder_status": "Frozen empirical public hypothesis, not organizer-certified"
+  },
+  "smoke": {
+    "passed": true,
+    "device": "cpu",
+    "checks": [
+      "affine roundtrip",
+      "incompatible offset rejection",
+      "five unchanged non-target channels",
+      "feature dimensions",
+      "curve2 climate independence",
+      "block-level fold isolation",
+      "exact checkpoint CPU reload",
+      "finite clamped inference",
+      "NaN output rejection",
+      "duplicated ID rejection",
+      "185130 official ID contract"
+    ]
+  },
+  "legacy_feature_parity": {
+    "scenarios": [
+      "ssp126",
+      "ssp585"
+    ],
+    "sites_per_scenario": 128,
+    "feature_max_absolute_difference": 0,
+    "anchor_bitwise_equal": true
+  },
+  "legacy_cpu_reproduction": {
+    "checkpoint": "CUP_0000_w256_d2_s0.pt",
+    "passed": false,
+    "max_absolute_difference": 0.000733285566024755,
+    "gate_absolute_tolerance": 0.0001,
+    "note": "CPU FP32 differs from historical GPU/TF32 inference; no tolerance relaxation or submission was performed. GPU benchmark restores original 256-site batches and TF32 under exclusive IEEE lock."
+  },
+  "target_month_audit": {
+    "code_trace": "common.py DEC=11; build_onestep.py selects glob_Y[:, :, DEC, :]; new target uses train_ydec[:, :,40,:2]",
+    "raw_file_comparison_done_by_this_agent": false,
+    "required_before_training": true
+  },
+  "training_design": {
+    "arms": [
+      "curve2",
+      "full"
+    ],
+    "feature_dimensions": [
+      36,
+      1209
+    ],
+    "seeds": [
+      20261113,
+      20261114
+    ],
+    "train_folds": [
+      2,
+      3,
+      4
+    ],
+    "tune_fold": 0,
+    "audit_fold": 1,
+    "width": 512,
+    "depth": 3,
+    "dropout": 0.2,
+    "learning_rate": 0.0003,
+    "batch_size": 2048,
+    "epochs": 30,
+    "patience": 5,
+    "bootstrap_blocks": 2000,
+    "maximum_seconds": 7200
+  },
+  "pending": [
+    "Parent-provided raw-source December40 temporal audit",
+    "GPU historical raw reproduction after coordinated service handover",
+    "Preregistration and four bounded training runs",
+    "One frozen audit and export",
+    "Independent official submission decision"
+  ]
+}
