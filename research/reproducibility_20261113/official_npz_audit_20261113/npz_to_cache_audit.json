@@ -1,0 +1,225 @@
+{
+  "created_utc": "2026-11-13T14:55:21.022180+00:00",
+  "scope": "Existing historical official archives; authenticated current file listing; new preparer outputs",
+  "competition": "ieee-bigdata-cup-2026-ai-emulation-challenge",
+  "official_listing_command": "C:/Python313/Scripts/kaggle.exe competitions files -c ieee-bigdata-cup-2026-ai-emulation-challenge -v",
+  "official_listing_exit_code": 0,
+  "official_file_listing": {
+    "public/README.md": {
+      "bytes": 2917,
+      "creation_date": "2026-07-02 03:17:00.647000"
+    },
+    "public/sample_submission.csv": {
+      "bytes": 4508571,
+      "creation_date": "2026-07-02 03:17:00.862000"
+    },
+    "public/sites_ssp.csv": {
+      "bytes": 35922,
+      "creation_date": "2026-07-02 03:17:00.742000"
+    },
+    "public/test_ssp126.npz": {
+      "bytes": 1613963852,
+      "creation_date": "2026-07-02 03:17:28.527000"
+    },
+    "public/test_ssp585.npz": {
+      "bytes": 1613963852,
+      "creation_date": "2026-07-02 03:17:33.963000"
+    }
+  },
+  "fresh_npz_download_performed": false,
+  "existing_files_overwritten": false,
+  "gpu_used": false,
+  "training_performed": false,
+  "submission_uploaded": false,
+  "preparer_sha256": "6fa16bf73ff1239fc9b034556c51d127c9271c315d925c2fe29fd9d44655425a",
+  "numpy": "2.5.4",
+  "archives": {
+    "ssp126": {
+      "path": "D:\\PROJECTS\\.cognition\\concursos-24h\\nuevos-20261028\\trabajo\\ai-emulation\\datos\\test_ssp126.npz",
+      "bytes": 1613963852,
+      "sha256": "e892a384be0fca069501d9f3907084e83659e16afabe6106efb8ba5f58bfb6c8",
+      "size_matches_current_official_listing": true,
+      "members": {
+        "test_x.npy": {
+          "bytes": 1611371648,
+          "compressed_bytes": 1611371648,
+          "compression_type": 0,
+          "crc32": "fe3f7d53",
+          "sha256": "9e32270b78e90fe461e516b79b94db933d3353c20cb1d9086d124dc15e0d98d5",
+          "cached_file": "E:\\ai-emulation-work\\ssp126_test_x.npy",
+          "cached_sha256": "9e32270b78e90fe461e516b79b94db933d3353c20cb1d9086d124dc15e0d98d5",
+          "member_equals_existing_cache_bytes": true,
+          "zip_crc_verified_by_full_read": true
+        },
+        "test_y0.npy": {
+          "bytes": 2591948,
+          "compressed_bytes": 2591948,
+          "compression_type": 0,
+          "crc32": "edb255f3",
+          "sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+          "cached_file": "E:\\ai-emulation-work\\ssp126_test_y0.npy",
+          "cached_sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+          "member_equals_existing_cache_bytes": true,
+          "zip_crc_verified_by_full_read": true
+        }
+      }
+    },
+    "ssp585": {
+      "path": "D:\\PROJECTS\\.cognition\\concursos-24h\\nuevos-20261028\\trabajo\\ai-emulation\\datos\\test_ssp585.npz",
+      "bytes": 1613963852,
+      "sha256": "6d5e9c1c85bfa872f0e6078c85720f240126c1cdf8a77b9d8e2601e195b35417",
+      "size_matches_current_official_listing": true,
+      "members": {
+        "test_x.npy": {
+          "bytes": 1611371648,
+          "compressed_bytes": 1611371648,
+          "compression_type": 0,
+          "crc32": "99d30b57",
+          "sha256": "61e7d0d0c9de8c27196bc8fe23402015920f945573dffe7fc13d83d6816bed0b",
+          "cached_file": "E:\\ai-emulation-work\\ssp585_test_x.npy",
+          "cached_sha256": "61e7d0d0c9de8c27196bc8fe23402015920f945573dffe7fc13d83d6816bed0b",
+          "member_equals_existing_cache_bytes": true,
+          "zip_crc_verified_by_full_read": true
+        },
+        "test_y0.npy": {
+          "bytes": 2591948,
+          "compressed_bytes": 2591948,
+          "compression_type": 0,
+          "crc32": "d48cbaf2",
+          "sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+          "cached_file": "E:\\ai-emulation-work\\ssp585_test_y0.npy",
+          "cached_sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+          "member_equals_existing_cache_bytes": true,
+          "zip_crc_verified_by_full_read": true
+        }
+      }
+    }
+  },
+  "prepared_outputs": {
+    "ssp126_test_y0.npy": {
+      "file": "E:\\ai-emulation-work\\official_npz_audit_20261113\\prepared\\ssp126_test_y0.npy",
+      "bytes": 2591948,
+      "shape": [
+        6171,
+        15,
+        7
+      ],
+      "dtype": "float32",
+      "sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+      "cached_file": "E:\\ai-emulation-work\\ssp126_test_y0.npy",
+      "cached_sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+      "byte_identical": true,
+      "array_identical": true,
+      "maximum_absolute_array_difference": 0.0,
+      "original_execution_output_file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\reproducibility_20261113\\official_npz_audit_20261113\\prepared\\ssp126_test_y0.npy"
+    },
+    "test_xann_ssp126.npy": {
+      "file": "E:\\ai-emulation-work\\official_npz_audit_20261113\\prepared\\test_xann_ssp126.npy",
+      "bytes": 134281088,
+      "shape": [
+        6171,
+        40,
+        136
+      ],
+      "dtype": "float32",
+      "sha256": "1ec0136c9168c8cc3c93ce6c8fbbb342b8f94826bc55d8466ea8793f8507f7d3",
+      "cached_file": "E:\\ai-emulation-work\\test_xann_ssp126.npy",
+      "cached_sha256": "1ec0136c9168c8cc3c93ce6c8fbbb342b8f94826bc55d8466ea8793f8507f7d3",
+      "byte_identical": true,
+      "array_identical": true,
+      "maximum_absolute_array_difference": 0.0,
+      "original_execution_output_file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\reproducibility_20261113\\official_npz_audit_20261113\\prepared\\test_xann_ssp126.npy"
+    },
+    "ssp585_test_y0.npy": {
+      "file": "E:\\ai-emulation-work\\official_npz_audit_20261113\\prepared\\ssp585_test_y0.npy",
+      "bytes": 2591948,
+      "shape": [
+        6171,
+        15,
+        7
+      ],
+      "dtype": "float32",
+      "sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+      "cached_file": "E:\\ai-emulation-work\\ssp585_test_y0.npy",
+      "cached_sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+      "byte_identical": true,
+      "array_identical": true,
+      "maximum_absolute_array_difference": 0.0,
+      "original_execution_output_file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\reproducibility_20261113\\official_npz_audit_20261113\\prepared\\ssp585_test_y0.npy"
+    },
+    "test_xann_ssp585.npy": {
+      "file": "E:\\ai-emulation-work\\official_npz_audit_20261113\\prepared\\test_xann_ssp585.npy",
+      "bytes": 134281088,
+      "shape": [
+        6171,
+        40,
+        136
+      ],
+      "dtype": "float32",
+      "sha256": "70b8eb3eb4d7efb0108bd780161d47250f80323a6fb5483fbf21ce7d5c13723d",
+      "cached_file": "E:\\ai-emulation-work\\test_xann_ssp585.npy",
+      "cached_sha256": "70b8eb3eb4d7efb0108bd780161d47250f80323a6fb5483fbf21ce7d5c13723d",
+      "byte_identical": true,
+      "array_identical": true,
+      "maximum_absolute_array_difference": 0.0,
+      "original_execution_output_file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\reproducibility_20261113\\official_npz_audit_20261113\\prepared\\test_xann_ssp585.npy"
+    },
+    "sample_submission.csv": {
+      "file": "E:\\ai-emulation-work\\official_npz_audit_20261113\\prepared\\sample_submission.csv",
+      "bytes": 4508571,
+      "sha256": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436",
+      "source_sha256": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436",
+      "byte_identical": true,
+      "original_execution_output_file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\reproducibility_20261113\\official_npz_audit_20261113\\prepared\\sample_submission.csv"
+    }
+  },
+  "all_member_cache_hashes_match": true,
+  "all_prepared_arrays_byte_identical": true,
+  "all_prepared_arrays_identical": true,
+  "status": "PASS",
+  "official_remote_checksum_limitation": "The authenticated listing supplies current names, sizes, and dates. The local archive hashes are measured here; this report does not claim a remote official SHA-256 unless one is separately obtained.",
+  "relocation": {
+    "created_utc": "2026-11-13T14:58:29.809842+00:00",
+    "from": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\reproducibility_20261113\\official_npz_audit_20261113\\prepared",
+    "to": "E:\\ai-emulation-work\\official_npz_audit_20261113\\prepared",
+    "all_hashes_preserved": true,
+    "only_newly_generated_copies_moved": true,
+    "original_archives_and_existing_caches_unchanged": true
+  },
+  "clone_cache_bridge": {
+    "observed_utc": "2026-11-13T14:55:06.394Z",
+    "all_five_outputs_byte_identical": true,
+    "checks": {
+      "ssp126_test_y0.npy": {
+        "sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad",
+        "matches_preparation": true,
+        "matches_existing_windows_cache": true,
+        "matches_clone_cache": true
+      },
+      "test_xann_ssp126.npy": {
+        "sha256": "1ec0136c9168c8cc3c93ce6c8fbbb342b8f94826bc55d8466ea8793f8507f7d3",
+        "matches_preparation": true,
+        "matches_existing_windows_cache": true,
+        "matches_clone_cache": true
+      },
+      "ssp585_test_y0.npy": {
+        "sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790",
+        "matches_preparation": true,
+        "matches_existing_windows_cache": true,
+        "matches_clone_cache": true
+      },
+      "test_xann_ssp585.npy": {
+        "sha256": "70b8eb3eb4d7efb0108bd780161d47250f80323a6fb5483fbf21ce7d5c13723d",
+        "matches_preparation": true,
+        "matches_existing_windows_cache": true,
+        "matches_clone_cache": true
+      },
+      "sample_submission.csv": {
+        "sha256": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436",
+        "matches_preparation": true,
+        "matches_existing_windows_cache": true,
+        "matches_clone_cache": true
+      }
+    }
+  }
+}
