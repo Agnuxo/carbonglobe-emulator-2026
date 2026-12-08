@@ -1,0 +1,58 @@
+{
+  "recorded_at_utc": "2026-11-13T14:36:04.372Z",
+  "process_id": 39156,
+  "passed": true,
+  "study": "age_specialists_20261113_v1",
+  "device": "cpu",
+  "gpu_used": false,
+  "real_training_inputs_accessed": false,
+  "plan_prepared": false,
+  "source_sha256": "186f462a8f36eed4d644098613fddb6faaeeddf7a98672c85c8fb3ab0f075fe7",
+  "parent_sha256": "230680807f1ec9a3ccd89c8739ac149284cb5c1b5eaa5b11707fcbd213fa2905",
+  "auxiliary_sha256": "5684f74e7254d045249b68bcec4d0fa889caf4ad50867c7b48e690f16483350c",
+  "source_hash_verified_on": [
+    "Windows repository",
+    "Linux clone"
+  ],
+  "synthetic_fits": 2,
+  "maximum_rounds_per_synthetic_fit": 12,
+  "invalid_climate_cases_rejected": 4,
+  "reload_maximum_absolute_difference": 0,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0"
+    },
+    "num_threads": 4,
+    "device_type": "cpu"
+  },
+  "seconds": 0.0766648900025757,
+  "timing_scope": "Synthetic smoke body; excludes interpreter/import/SSH startup. Not a full-data runtime estimate.",
+  "memory": {
+    "VmSize": 860401664,
+    "VmHWM": 226689024,
+    "VmRSS": 226689024
+  },
+  "memory_limit": {
+    "kind": "RLIMIT_AS",
+    "bytes": 6442450944
+  },
+  "checks": [
+    "519-feature dimensions and order",
+    "population standard deviation",
+    "OLS slope and decade difference",
+    "offset-invariant variation summaries",
+    "nonfinite and wrong-shape rejection",
+    "exact frozen 116-feature reuse",
+    "both real LightGBM CPU paths",
+    "clamped tune metric",
+    "checkpoint reload",
+    "feature-name persistence",
+    "cumulative budget enforcement"
+  ],
+  "independent_review": "The research agent reviewed climate_features, the residual fit and final-prediction early-stopping metric, seed alignment, and resource limits. No blocking issue was found. The inference deadline limitation was corrected before the final smoke."
+}
