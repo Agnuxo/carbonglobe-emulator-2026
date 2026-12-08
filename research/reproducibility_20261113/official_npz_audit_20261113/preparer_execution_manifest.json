@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "target_year": 40,
+  "target_month_index": 11,
+  "age_order": [
+    1,
+    10,
+    20,
+    30,
+    50,
+    70,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500
+  ],
+  "forcing_reduction": "float32 arithmetic mean over month axis2",
+  "training_arrays_created": false,
+  "numpy": "2.5.4",
+  "outputs": {
+    "sample_submission.csv": {
+      "bytes": 4508571,
+      "sha256": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436"
+    },
+    "ssp126_test_y0.npy": {
+      "bytes": 2591948,
+      "sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad"
+    },
+    "ssp585_test_y0.npy": {
+      "bytes": 2591948,
+      "sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790"
+    },
+    "test_xann_ssp126.npy": {
+      "bytes": 134281088,
+      "sha256": "1ec0136c9168c8cc3c93ce6c8fbbb342b8f94826bc55d8466ea8793f8507f7d3"
+    },
+    "test_xann_ssp585.npy": {
+      "bytes": 134281088,
+      "sha256": "70b8eb3eb4d7efb0108bd780161d47250f80323a6fb5483fbf21ce7d5c13723d"
+    }
+  }
+}
