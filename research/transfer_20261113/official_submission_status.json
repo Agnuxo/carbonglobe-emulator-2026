@@ -1,0 +1,50 @@
+{
+  "submissions": [
+    {
+      "ref": "58311826",
+      "file_name": "T1113_aux_shape_2seed_affine.csv",
+      "date": "2026-11-13 14:22:59.170000",
+      "description": "Preregistered auxiliary age-profile shape hypothesis: fixed two-seed ensemble, reused frozen curve2 controls, no score-fitted weights; exact checkpoint-to-CSV replay passed.",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.096"
+    },
+    {
+      "ref": "58311811",
+      "file_name": "T1113_full_2seed_affine.csv",
+      "date": "2026-11-13 14:22:27.490000",
+      "description": "Preregistered full forcing/state arm: equal two-seed ensemble, geographic train/tune/audit, frozen empirical decoder; exact checkpoint-to-CSV replay passed.",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.113"
+    },
+    {
+      "ref": "58311797",
+      "file_name": "T1113_curve2_2seed_affine.csv",
+      "date": "2026-11-13 14:21:45.433000",
+      "description": "Preregistered curve2 arm: equal two-seed ensemble, geographic train/tune/audit, frozen empirical decoder; exact checkpoint-to-CSV replay passed.",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.108"
+    },
+    {
+      "ref": "58311173",
+      "file_name": "T1113_CUP0000_affine.csv",
+      "date": "2026-11-13 14:01:15.213000",
+      "description": "Frozen encoding diagnostic: CUP0000 existing weights, community affine height/AGB decoder, historical GPU replay passed, no retraining.",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.106"
+    },
+    {
+      "ref": "58145080",
+      "file_name": "S1109.csv",
+      "date": "2026-11-09 00:12:19.297000",
+      "description": "S1109: closed-form blend over scored submissions and probes (method published by Lucas Bruzzone, Apache 2.0); predicted public 0.0586 before submitting.",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.060"
+    }
+  ],
+  "quota": {
+    "num_today": 4,
+    "num_total": 43,
+    "num_allowed_now": 1,
+    "limited_by_total": false
+  }
+}

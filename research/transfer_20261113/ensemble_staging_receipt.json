@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    {
+      "arm": "curve2",
+      "file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\transfer_20261113\\submissions\\T1113_curve2_2seed_affine.csv",
+      "sha256": "bd6d4c7dc484dc788e00fef7f6e6b4d61f4e64eb468858e88662436e65b7d920",
+      "rows": 185130,
+      "validation": "PASS",
+      "audit_metric": {
+        "agb_mse": 0.07315280957533306,
+        "height_mse": 0.034506077808809085,
+        "mse": 0.053829443692071065
+      },
+      "selection": "Predeclared equal two-seed ensemble; no fitting to audit or public scores"
+    },
+    {
+      "arm": "full",
+      "file": "D:\\PROJECTS\\carbonglobe-emulator-2026\\research\\transfer_20261113\\submissions\\T1113_full_2seed_affine.csv",
+      "sha256": "bf2e905a854d74e84dce2653724f33313601c3b27cc6b36608149be333e9023b",
+      "rows": 185130,
+      "validation": "PASS",
+      "audit_metric": {
+        "agb_mse": 0.07676383479590308,
+        "height_mse": 0.03359128179706277,
+        "mse": 0.055177558296482916
+      },
+      "selection": "Predeclared equal two-seed ensemble; no fitting to audit or public scores"
+    }
+  ],
+  "paired_bootstrap": {
+    "blocks": 53,
+    "ci95": [
+      -0.014398713895895286,
+      0.024218115911663472
+    ],
+    "comparison": "full minus curve2; negative favors full",
+    "interpretation": "Experiment audit only; not proof of hidden SSP performance",
+    "mean_delta": 0.0013481146044118557,
+    "replicates": 2000
+  }
+}
