@@ -1,0 +1,16 @@
+{"search": "synthetic", "completed_queries": 2, "total_queries": 2, "elapsed_seconds": 0.09158968800329603}
+{"search": "synthetic_direct", "completed_queries": 3, "total_queries": 3, "elapsed_seconds": 0.10157148400321603}
+{
+  "status": "PASS",
+  "checks": [
+    "active positive-affine invariance",
+    "constant flags",
+    "float32 maximum backward spacing",
+    "subnormal spacing",
+    "deterministic exact ties",
+    "all threshold candidates",
+    "flag mismatch rejection",
+    "direct exhaustive neighbor agreement"
+  ],
+  "elapsed_seconds": 0.10246449999976903
+}
