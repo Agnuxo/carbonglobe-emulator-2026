@@ -4,7 +4,7 @@
     "valid": true,
     "changed_weight_rejected": true,
     "unsafe_'../model.bin'": true,
-    "unsafe_'folder\\model.bin'": true,
+    "unsafe_'folder\\\\model.bin'": true,
     "unsafe_'/model.bin'": true,
     "unsafe_'C:/model.bin'": true,
     "unlisted_asset_rejected": true

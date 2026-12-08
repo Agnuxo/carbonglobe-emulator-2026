@@ -1,0 +1,15 @@
+{
+  "candidate": "T1113_CUP0000_affine.csv",
+  "sha256": "501509293a895cb7c80ee4db1531ca1b0df4b312e29fd6fecf38cf3b631cf151",
+  "rows": 185130,
+  "validation": "PASS",
+  "quota_before": {
+    "num_today": 0,
+    "num_total": 39,
+    "num_allowed_now": 5,
+    "limited_by_total": false
+  },
+  "comparison": "Existing CUP0000 weights; only frozen community height/AGB decoder added",
+  "historical_raw_replay_max_abs": 2.3837280238581116e-07,
+  "historical_raw_replay_passed": true
+}
