@@ -1,0 +1,218 @@
+{
+  "scope": "historical_component_csv_composition_only",
+  "not_full_reproduction_from_trained_weights": true,
+  "reference_submission_id": "58145080",
+  "reference_sha256": "58e4123e893837374f81c3a7b14e0bd85c9e18fbe294c9f491ea24ef7271f15a",
+  "reconstructed_sha256": "58e4123e893837374f81c3a7b14e0bd85c9e18fbe294c9f491ea24ef7271f15a",
+  "byte_identical": true,
+  "numerically_equal_at_1e_minus_10": true,
+  "maximum_absolute_difference": 0.0,
+  "mean_squared_difference": 0.0,
+  "rows": 185130,
+  "components": [
+    {
+      "filename": "D04_crece_x_calentamiento.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\D04_crece_x_calentamiento.csv",
+      "sha256": "c8fcca00f450b4c9c29f7a1a70c2b91ce472dce739b8767e2299f219b736e7f0",
+      "submission_id": "58145046",
+      "score": 0.065,
+      "weight": 0.13872609418384996
+    },
+    {
+      "filename": "D03_crece_medio.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\D03_crece_medio.csv",
+      "sha256": "904f5adbf4048bb9c78b1d8ab81ce655ac0ba0c8d871816418b7750cb4fa76f0",
+      "submission_id": "58145023",
+      "score": 0.063,
+      "weight": 0.09488615652320895
+    },
+    {
+      "filename": "D02_crece_viejo.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\D02_crece_viejo.csv",
+      "sha256": "7a225ad328745591b53a6be0419f6495d8ccb152e6946e10c41e6a4dfc8b8154",
+      "submission_id": "58144999",
+      "score": 0.066,
+      "weight": -0.06607609667747086
+    },
+    {
+      "filename": "D01_crece_joven.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\D01_crece_joven.csv",
+      "sha256": "296e93cd1ded13c31e4698dab861ef701205278900fd30bacd8ab87a7319ce29",
+      "submission_id": "58144964",
+      "score": 0.062,
+      "weight": 0.8647177935888637
+    },
+    {
+      "filename": "C20_stack.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C20_stack.csv",
+      "sha256": "4de575e8a21e48ab42876efc694326c3e9161c7b0dc7971d29468e06fc1bb239",
+      "submission_id": "58108828",
+      "score": 0.062,
+      "weight": 0.05632238052422559
+    },
+    {
+      "filename": "C19_Eaff.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C19_Eaff.csv",
+      "sha256": "bdd37339d0fae3219f645fdad4b8964c8476188dc3ba9ad00612b135d6dccc40",
+      "submission_id": "58108812",
+      "score": 0.153,
+      "weight": -0.08636003046505962
+    },
+    {
+      "filename": "C18_L3nc.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C18_L3nc.csv",
+      "sha256": "d7109d87dc6f17074354581cef4660d214a48af2fe8c05c97bb98d8b2249deff",
+      "submission_id": "58108782",
+      "score": 0.093,
+      "weight": 0.03606584389110697
+    },
+    {
+      "filename": "C17_L3aff.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C17_L3aff.csv",
+      "sha256": "10fac9e7d40767868287b98cad5116f562a2c89def1a317c867bc79c77ee0b89",
+      "submission_id": "58108764",
+      "score": 0.087,
+      "weight": 0.05717885216589703
+    },
+    {
+      "filename": "C16_L2map.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C16_L2map.csv",
+      "sha256": "97af925526159bf23d252c2e26ad7f719ecf866a40f47fcd058cff70510afcce",
+      "submission_id": "58084317",
+      "score": 0.085,
+      "weight": -0.012979850918739844
+    },
+    {
+      "filename": "C15_stack3.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C15_stack3.csv",
+      "sha256": "b39d98963edd887ea3d4a46febe8b77c21a14b4a6ab91c352205883e7444bc97",
+      "submission_id": "58084201",
+      "score": 0.063,
+      "weight": 0.05916899995839451
+    },
+    {
+      "filename": "C13_Emap_raw.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C13_Emap_raw.csv",
+      "sha256": "899ba8406b524284128e6e299f4305f64d2c16e967870d528905205e6b593e73",
+      "submission_id": "58084167",
+      "score": 0.154,
+      "weight": 0.28530080377552697
+    },
+    {
+      "filename": "C11_Lmap_back.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C11_Lmap_back.csv",
+      "sha256": "18f39c6c51e86f8215ead30342f2cb50ec5f97727088a2e76885b099f7b7c471",
+      "submission_id": "58084080",
+      "score": 0.143,
+      "weight": 0.23142971335524193
+    },
+    {
+      "filename": "C10_Lmap.csv",
+      "path": "E:\\ai-emulation-work\\subs-h2\\C10_Lmap.csv",
+      "sha256": "ec2ff91458a2975453129fa8849a98c8885c376f0747ce08a94e75628771b594",
+      "submission_id": "58084058",
+      "score": 0.094,
+      "weight": -0.33657342578221117
+    },
+    {
+      "filename": "C05_perage_0.2to0.4.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C05_perage_0.2to0.4.csv",
+      "sha256": "2895a82ab7d55a42a13b4c6d0a2b2ee179379d500524e9ceaa8778f92efe553d",
+      "submission_id": "57869182",
+      "score": 0.077,
+      "weight": 0.007065952560286019
+    },
+    {
+      "filename": "C04_pervar_h0.45_a0.3.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C04_pervar_h0.45_a0.3.csv",
+      "sha256": "8024a8a47ce0e3fabf0054cd0666d3e8761ef30b83684034be0dd0741cf54e9b",
+      "submission_id": "57869180",
+      "score": 0.08,
+      "weight": -0.14876280511644455
+    },
+    {
+      "filename": "C04_pervar_h0.3_a0.45.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C04_pervar_h0.3_a0.45.csv",
+      "sha256": "dfdeb9b763e27261b6d3e85982b1c02038674bfd1bca2b7bc732258d57760f5a",
+      "submission_id": "57869176",
+      "score": 0.076,
+      "weight": 0.09491883311661914
+    },
+    {
+      "filename": "C06_selfcal_w0.309_s1.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C06_selfcal_w0.309_s1.csv",
+      "sha256": "6d9917c2f86fd173032a0c37dacaa13751dfb8db92ce0c4e75bb6ed5a9d278e6",
+      "submission_id": "57869150",
+      "score": 0.093,
+      "weight": 0.07255110535773662
+    },
+    {
+      "filename": "C07_ens4_w0.309.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C07_ens4_w0.309.csv",
+      "sha256": "ce0475f1215a5a0fd1e27e4e2a465e53057c5c85008a1e5f27ffb237b5706fce",
+      "submission_id": "57869149",
+      "score": 0.077,
+      "weight": 0.15874907516456607
+    },
+    {
+      "filename": "C03_blend_twoemu_w0.3.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C03_blend_twoemu_w0.3.csv",
+      "sha256": "741697d324b65da707daa63e3bed1f9ead46b40a848301f0efd7cdd6ccb2b2a7",
+      "submission_id": "57823904",
+      "score": 0.082,
+      "weight": -0.07147402949906
+    },
+    {
+      "filename": "C_blend_v2_w0.3.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C_blend_v2_w0.3.csv",
+      "sha256": "211d4c92662d718433ed9fdfec30882f3c35cc544d584307ec05fe67c5fc8557",
+      "submission_id": "57823651",
+      "score": 0.076,
+      "weight": 0.0017553886660124631
+    },
+    {
+      "filename": "C02_delta_v2.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C02_delta_v2.csv",
+      "sha256": "c95ddc88303521db5969d84ff3e452c7bb9810d6526c4ab5111ac8e4694415cd",
+      "submission_id": "57823647",
+      "score": 0.109,
+      "weight": -0.08712177405602281
+    },
+    {
+      "filename": "S06_nn_clamp.csv",
+      "path": "E:\\ai-emulation-work\\subs\\S06_nn_clamp.csv",
+      "sha256": "6079e915c85f61532216cba3042d3c6323d155442d2c27773c5602f050ff7f2b",
+      "submission_id": "57823466",
+      "score": 0.166,
+      "weight": -0.27157086250681517
+    },
+    {
+      "filename": "C01_anchor_affine.csv",
+      "path": "E:\\ai-emulation-work\\subs\\C01_anchor_affine.csv",
+      "sha256": "a15f0c8a9e4629f9860cd108f8e94d29295a040bf0d7bec9cf50f15825f295c4",
+      "submission_id": "57823465",
+      "score": 0.137,
+      "weight": -0.18831005368620982
+    },
+    {
+      "filename": "P2_anchor_raw.csv",
+      "path": "E:\\ai-emulation-work\\subs\\P2_anchor_raw.csv",
+      "sha256": "b42d8c2acb9c8cd3f4388ac703ecc70b773c90dae2607ddc7d743ee623d31248",
+      "submission_id": "57806601",
+      "score": 0.094,
+      "weight": 0.11039193587649802
+    }
+  ],
+  "component_count": 24,
+  "base_component": "D01_crece_joven.csv",
+  "eigenvalue_relative_cutoff": 0.01,
+  "active_directions": 10,
+  "predicted_public_mse_at_creation": 0.058555736206323705,
+  "coefficient_sum": 1.0,
+  "original_composition_source": "D:\\PROJECTS\\.cognition\\cartera-gpu-20261107\\mezcla_afin.py",
+  "original_composition_source_sha256": "815d5bc2c961f36ba881adeb8a2a3d776329d61f7c10ca6dbb6f3dce4bc9d3f1",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "note": "No labels, new predictions, new Kaggle submissions, or training used; this freezes the original composition."
+}
