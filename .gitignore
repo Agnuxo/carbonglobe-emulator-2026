@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+# Competition and benchmark data are licensed for non-commercial academic use
+# only and are NOT redistributed here. Download them yourself (see README).
+data/
+work/
+*.npy
+*.npz
+*.csv
+!manifest/*.csv
+*.pt
+*.joblib
+
+# Private session coordination, credentials-adjacent operation notes, and local release payloads.
+research/**/ACTIVE_SESSION.json
+research/**/automation_before.json
+research/**/automation_*.json
+research/**/jev_*.json
+research/**/materials_drive.json
+research/**/materials_drive_*.json
+research/**/release_bundle/
+research/**/dynamics_bundle/
+research/**/restored_bundle/
+research/**/runtime_private/
+research/**/delivery/
+*.zip
+*.tar.gz
