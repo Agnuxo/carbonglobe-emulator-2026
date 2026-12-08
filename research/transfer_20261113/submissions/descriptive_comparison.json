@@ -1,0 +1,545 @@
+{
+  "audit_interpretation": "Fold1 already used by the parent study; descriptive comparison only, no arm or parameter selection",
+  "completed_utc": "2026-11-13T14:16:35.296373+00:00",
+  "equal_seed_ensemble": {
+    "frozen_control_metric": {
+      "agb_mse": 0.07315280957533306,
+      "height_mse": 0.034506077808809085,
+      "mse": 0.053829443692071065
+    },
+    "new_metric": {
+      "agb_mse": 0.07588064132456114,
+      "height_mse": 0.039572596493538614,
+      "mse": 0.05772661890904988
+    },
+    "stratified_new": {
+      "by_age": {
+        "1": {
+          "agb_mse": 0.019602013178927374,
+          "height_mse": 0.011941496321980497,
+          "mse": 0.015771754750453938
+        },
+        "10": {
+          "agb_mse": 0.023221158491855583,
+          "height_mse": 0.013824917287518914,
+          "mse": 0.01852303788968725
+        },
+        "100": {
+          "agb_mse": 0.06609268379878604,
+          "height_mse": 0.04283655423115082,
+          "mse": 0.054464619014968435
+        },
+        "150": {
+          "agb_mse": 0.0831353805567492,
+          "height_mse": 0.04298446052643603,
+          "mse": 0.06305992054159261
+        },
+        "20": {
+          "agb_mse": 0.028502229962970388,
+          "height_mse": 0.02157997721037055,
+          "mse": 0.025041103586670464
+        },
+        "200": {
+          "agb_mse": 0.09584081531570668,
+          "height_mse": 0.04326093329458868,
+          "mse": 0.06955087430514768
+        },
+        "250": {
+          "agb_mse": 0.10535949805213236,
+          "height_mse": 0.04321060597020862,
+          "mse": 0.07428505201117047
+        },
+        "30": {
+          "agb_mse": 0.03427784773363151,
+          "height_mse": 0.04063305478242089,
+          "mse": 0.037455451258026205
+        },
+        "300": {
+          "agb_mse": 0.1102187310800173,
+          "height_mse": 0.04398551757790919,
+          "mse": 0.07710212432896324
+        },
+        "350": {
+          "agb_mse": 0.11473044211384843,
+          "height_mse": 0.04473052097528788,
+          "mse": 0.07973048154456816
+        },
+        "400": {
+          "agb_mse": 0.11681744120798634,
+          "height_mse": 0.04415885887779856,
+          "mse": 0.08048815004289248
+        },
+        "450": {
+          "agb_mse": 0.1182619147920842,
+          "height_mse": 0.04453644062425006,
+          "mse": 0.08139917770816714
+        },
+        "50": {
+          "agb_mse": 0.04623146822600445,
+          "height_mse": 0.05919140518411321,
+          "mse": 0.052711436705058824
+        },
+        "500": {
+          "agb_mse": 0.12018915096955252,
+          "height_mse": 0.04613853125995301,
+          "mse": 0.08316384111475278
+        },
+        "70": {
+          "agb_mse": 0.05572884438816482,
+          "height_mse": 0.05057567327909241,
+          "mse": 0.05315225883362861
+        }
+      },
+      "by_climate_distance_regime": {
+        "0": {
+          "agb_mse": 0.01696553376731298,
+          "height_mse": 0.03761088495612759,
+          "mse": 0.027288209361720286,
+          "sites": 3198
+        },
+        "1": {
+          "agb_mse": 0.02626522366185282,
+          "height_mse": 0.03578001585725646,
+          "mse": 0.03102261975955464,
+          "sites": 3588
+        },
+        "2": {
+          "agb_mse": 0.16646917841773226,
+          "height_mse": 0.0444876355095141,
+          "mse": 0.10547840696362318,
+          "sites": 4045
+        }
+      }
+    },
+    "test_candidates": {
+      "community_affine": {
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "file": "/srv/ai-data-250-a/ieee-carbon/research/curve2_aux_shape_20261113_v1/run/ensemble_community_affine.csv",
+        "finite": true,
+        "normalization": "height/10.90645, agb/3.39567",
+        "rows": 185130,
+        "sha256": "cc6dd97ce966f23e6a40dfd029c1644b60b12b8f0e3fe0c409ac8ca0c356ec69",
+        "template_exact": true
+      },
+      "raw": {
+        "columns": [
+          "id",
+          "height",
+          "agb"
+        ],
+        "file": "/srv/ai-data-250-a/ieee-carbon/research/curve2_aux_shape_20261113_v1/run/ensemble_raw.csv",
+        "finite": true,
+        "normalization": "height/10.90645, agb/3.39567",
+        "rows": 185130,
+        "sha256": "6db167c090a79ef815bc1013bef7f52eb15e37234a0278f402f58168c08a0b76",
+        "template_exact": true
+      }
+    },
+    "weights": [
+      0.5,
+      0.5
+    ]
+  },
+  "kaggle_submission_performed": false,
+  "paired_block_bootstrap": {
+    "blocks": 53,
+    "ci95": [
+      -0.003097855346141966,
+      0.012138745188563355
+    ],
+    "comparison": "curve2_aux_shape minus frozen curve2; negative favors auxiliary shape",
+    "interpretation": "Descriptive paired comparison on a reused audit fold; no selection or independent-generalization claim",
+    "mean_delta": 0.003897175216978812,
+    "replicates": 2000
+  },
+  "seeds": {
+    "20261113": {
+      "control_metric": {
+        "agb_mse": 0.07610163027188686,
+        "height_mse": 0.035788183768464266,
+        "mse": 0.05594490702017556
+      },
+      "new_metric": {
+        "agb_mse": 0.08177359636247407,
+        "height_mse": 0.04128062651610801,
+        "mse": 0.06152711143929103
+      },
+      "stratified_new": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.020081208473280886,
+            "height_mse": 0.013079215733123302,
+            "mse": 0.016580212103202097
+          },
+          "10": {
+            "agb_mse": 0.023160540570176042,
+            "height_mse": 0.014720641582564677,
+            "mse": 0.01894059107637036
+          },
+          "100": {
+            "agb_mse": 0.07195657570379528,
+            "height_mse": 0.04514577211311327,
+            "mse": 0.05855117390845428
+          },
+          "150": {
+            "agb_mse": 0.09037169155688783,
+            "height_mse": 0.0451428093502754,
+            "mse": 0.06775725045358162
+          },
+          "20": {
+            "agb_mse": 0.02844631752253252,
+            "height_mse": 0.02215875275339517,
+            "mse": 0.025302535137963846
+          },
+          "200": {
+            "agb_mse": 0.10386697629118521,
+            "height_mse": 0.04510805128111218,
+            "mse": 0.07448751378614868
+          },
+          "250": {
+            "agb_mse": 0.11438954285678858,
+            "height_mse": 0.04466833146963138,
+            "mse": 0.07952893716320998
+          },
+          "30": {
+            "agb_mse": 0.034963643678447766,
+            "height_mse": 0.04184145711024541,
+            "mse": 0.038402550394346584
+          },
+          "300": {
+            "agb_mse": 0.11976522573215088,
+            "height_mse": 0.04558441429809696,
+            "mse": 0.08267482001512391
+          },
+          "350": {
+            "agb_mse": 0.12453758713405588,
+            "height_mse": 0.04621357089695611,
+            "mse": 0.085375579015506
+          },
+          "400": {
+            "agb_mse": 0.12666861611949398,
+            "height_mse": 0.04600731357427924,
+            "mse": 0.08633796484688662
+          },
+          "450": {
+            "agb_mse": 0.12823767758709945,
+            "height_mse": 0.04681152275535482,
+            "mse": 0.08752460017122714
+          },
+          "50": {
+            "agb_mse": 0.049410214028950565,
+            "height_mse": 0.060712082330993254,
+            "mse": 0.05506114817997192
+          },
+          "500": {
+            "agb_mse": 0.13040480055936676,
+            "height_mse": 0.04859787776263423,
+            "mse": 0.08950133916100049
+          },
+          "70": {
+            "agb_mse": 0.060343327622899436,
+            "height_mse": 0.05341758472984479,
+            "mse": 0.05688045617637212
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.018468893819436248,
+            "height_mse": 0.03795975674129501,
+            "mse": 0.02821432528036563,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.02937666738640766,
+            "height_mse": 0.037473858075137645,
+            "mse": 0.03342526273077265,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.17829983119529516,
+            "height_mse": 0.047282808643686176,
+            "mse": 0.11279131991949065,
+            "sites": 4045
+          }
+        }
+      },
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/curve2_aux_shape_20261113_v1/run/curve2_aux_shape_seed20261113/submission_community_affine.csv",
+          "finite": true,
+          "input_diagnostics": {
+            "ssp126": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2786,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            },
+            "ssp585": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2935,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            }
+          },
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "749b4a4ec4cadf9f514b45fdfd8098ffa8016622e1b5ab0afe63e337dddd0930",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/curve2_aux_shape_20261113_v1/run/curve2_aux_shape_seed20261113/submission_raw.csv",
+          "finite": true,
+          "input_diagnostics": {
+            "ssp126": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2786,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            },
+            "ssp585": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2935,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            }
+          },
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "1246dd12db83eb12f616ce435dcb076c9d94907bb831d8a1550d963611036459",
+          "template_exact": true
+        }
+      }
+    },
+    "20261114": {
+      "control_metric": {
+        "agb_mse": 0.07331167330857093,
+        "height_mse": 0.03416511884828262,
+        "mse": 0.053738396078426766
+      },
+      "new_metric": {
+        "agb_mse": 0.07596278365464501,
+        "height_mse": 0.039954194757356655,
+        "mse": 0.05795848920600083
+      },
+      "stratified_new": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.020017905458391574,
+            "height_mse": 0.01150948021701047,
+            "mse": 0.015763692837701022
+          },
+          "10": {
+            "agb_mse": 0.024614323149806955,
+            "height_mse": 0.013838905901998875,
+            "mse": 0.019226614525902914
+          },
+          "100": {
+            "agb_mse": 0.06510429321115647,
+            "height_mse": 0.04275540334714086,
+            "mse": 0.05392984827914867
+          },
+          "150": {
+            "agb_mse": 0.0826689891422237,
+            "height_mse": 0.04315804142730946,
+            "mse": 0.06291351528476656
+          },
+          "20": {
+            "agb_mse": 0.03024468878793572,
+            "height_mse": 0.02212753732183694,
+            "mse": 0.026186113054886332
+          },
+          "200": {
+            "agb_mse": 0.09587852685566674,
+            "height_mse": 0.04381046695805596,
+            "mse": 0.06984449690686136
+          },
+          "250": {
+            "agb_mse": 0.10521592940869028,
+            "height_mse": 0.044195246548558734,
+            "mse": 0.07470558797862449
+          },
+          "30": {
+            "agb_mse": 0.03559530982194448,
+            "height_mse": 0.04077116991892369,
+            "mse": 0.03818323987043409
+          },
+          "300": {
+            "agb_mse": 0.1101052071045418,
+            "height_mse": 0.04493519936976849,
+            "mse": 0.07752020323715514
+          },
+          "350": {
+            "agb_mse": 0.11466582062166646,
+            "height_mse": 0.045930609632143106,
+            "mse": 0.08029821512690477
+          },
+          "400": {
+            "agb_mse": 0.11684571206157876,
+            "height_mse": 0.04512695636616971,
+            "mse": 0.08098633421387423
+          },
+          "450": {
+            "agb_mse": 0.11825788723165162,
+            "height_mse": 0.04524977856726761,
+            "mse": 0.08175383289945962
+          },
+          "50": {
+            "agb_mse": 0.04571040102372538,
+            "height_mse": 0.05932912025669779,
+            "mse": 0.05251976064021158
+          },
+          "500": {
+            "agb_mse": 0.11991202692422356,
+            "height_mse": 0.046857958522747434,
+            "mse": 0.0833849927234855
+          },
+          "70": {
+            "agb_mse": 0.05460473401647158,
+            "height_mse": 0.049717047004720696,
+            "mse": 0.05216089051059615
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.017589174964414145,
+            "height_mse": 0.03902318561184364,
+            "mse": 0.028306180288128893,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.024578534858788293,
+            "height_mse": 0.03558515355578434,
+            "mse": 0.030081844207286317,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.16769219904917954,
+            "height_mse": 0.04456568723661304,
+            "mse": 0.1061289431428963,
+            "sites": 4045
+          }
+        }
+      },
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/curve2_aux_shape_20261113_v1/run/curve2_aux_shape_seed20261114/submission_community_affine.csv",
+          "finite": true,
+          "input_diagnostics": {
+            "ssp126": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2786,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            },
+            "ssp585": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2935,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            }
+          },
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "c04b68fc720fda9d09ba5a79af4b1a92a694b0432743076faf790012b0757b7f",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/curve2_aux_shape_20261113_v1/run/curve2_aux_shape_seed20261114/submission_raw.csv",
+          "finite": true,
+          "input_diagnostics": {
+            "ssp126": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2786,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            },
+            "ssp585": {
+              "clipped": 0,
+              "clipped_fraction": 0.0,
+              "degenerate_by_variable": {
+                "gpp": 0,
+                "lai": 0,
+                "npp": 0,
+                "rh": 2935,
+                "soil": 0
+              },
+              "feature_values": 10737540
+            }
+          },
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "a3335ad4b0bb8fa7deb2d652c2a322f9686967aeddd3ffa6fdde5bdc1ac85d8c",
+          "template_exact": true
+        }
+      }
+    }
+  },
+  "selection_performed": false,
+  "study": "curve2_aux_shape_20261113_v1"
+}

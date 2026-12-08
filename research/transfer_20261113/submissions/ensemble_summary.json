@@ -1,0 +1,934 @@
+{
+  "audit_independence": "Reserved for this experiment, not independent of all historical project activity",
+  "completed_utc": "2026-11-13T14:12:24.313355+00:00",
+  "decoder_status": {
+    "formula": "physical=(stored-offset)/slope; only height and agb",
+    "offset": [
+      -0.9009469747543335,
+      -0.4014120101928711
+    ],
+    "provenance": "Frozen community-published affine hypothesis: height=(stored+0.900947)/0.876341; agb=(stored+0.401412)/0.876; not official",
+    "slope": [
+      0.8763409852981567,
+      0.8759999871253967
+    ],
+    "status": "community empirical hypothesis, not organizer-certified"
+  },
+  "ensembles": {
+    "curve2": {
+      "audit_metric": {
+        "agb_mse": 0.07315280957533306,
+        "height_mse": 0.034506077808809085,
+        "mse": 0.053829443692071065
+      },
+      "audit_strata": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.020162540849376447,
+            "height_mse": 0.012534377735583758,
+            "mse": 0.016348459292480102
+          },
+          "10": {
+            "agb_mse": 0.02398157223383654,
+            "height_mse": 0.014948264285107616,
+            "mse": 0.019464918259472077
+          },
+          "100": {
+            "agb_mse": 0.06341568401721305,
+            "height_mse": 0.037148070282880266,
+            "mse": 0.050281877150046665
+          },
+          "150": {
+            "agb_mse": 0.07990329277129614,
+            "height_mse": 0.037142858662672966,
+            "mse": 0.05852307571698456
+          },
+          "20": {
+            "agb_mse": 0.02915927817393388,
+            "height_mse": 0.02158983395208773,
+            "mse": 0.025374556063010804
+          },
+          "200": {
+            "agb_mse": 0.09116248955777516,
+            "height_mse": 0.03520158663328132,
+            "mse": 0.06318203809552825
+          },
+          "250": {
+            "agb_mse": 0.10005392340013136,
+            "height_mse": 0.03479913858333514,
+            "mse": 0.06742653099173324
+          },
+          "30": {
+            "agb_mse": 0.03458899781826794,
+            "height_mse": 0.04131797150751584,
+            "mse": 0.03795348466289189
+          },
+          "300": {
+            "agb_mse": 0.10606597701740451,
+            "height_mse": 0.03516946098601479,
+            "mse": 0.07061771900170964
+          },
+          "350": {
+            "agb_mse": 0.10979770781317338,
+            "height_mse": 0.036753787023118364,
+            "mse": 0.07327574741814588
+          },
+          "400": {
+            "agb_mse": 0.11190942971270168,
+            "height_mse": 0.03770125748733167,
+            "mse": 0.07480534360001667
+          },
+          "450": {
+            "agb_mse": 0.11287412604404226,
+            "height_mse": 0.038368250149798715,
+            "mse": 0.07562118809692049
+          },
+          "50": {
+            "agb_mse": 0.045047851074196725,
+            "height_mse": 0.0520959779915356,
+            "mse": 0.048571914532866155
+          },
+          "500": {
+            "agb_mse": 0.1151664076260524,
+            "height_mse": 0.040111465544857824,
+            "mse": 0.0776389365854551
+          },
+          "70": {
+            "agb_mse": 0.05400286552059444,
+            "height_mse": 0.04270886630701461,
+            "mse": 0.04835586591380453
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.02247122130542445,
+            "height_mse": 0.03785298972188445,
+            "mse": 0.030162105513654454,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.02038896900706278,
+            "height_mse": 0.028202970287566447,
+            "mse": 0.024295969647314616,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.16002459678080191,
+            "height_mse": 0.0374509790419867,
+            "mse": 0.09873778791139429,
+            "sites": 4045
+          }
+        }
+      },
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/ensemble_curve2_community_affine.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "bd6d4c7dc484dc788e00fef7f6e6b4d61f4e64eb468858e88662436e65b7d920",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/ensemble_curve2_raw.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "048626ac32564a90f54b7ac05469cc1bccd954223ac1f90eb39a004294f24363",
+          "template_exact": true
+        }
+      },
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    "full": {
+      "audit_metric": {
+        "agb_mse": 0.07676383479590308,
+        "height_mse": 0.03359128179706277,
+        "mse": 0.055177558296482916
+      },
+      "audit_strata": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.017195586629829604,
+            "height_mse": 0.008279827300842795,
+            "mse": 0.0127377069653362
+          },
+          "10": {
+            "agb_mse": 0.021649046023992244,
+            "height_mse": 0.01036722231894478,
+            "mse": 0.01600813417146851
+          },
+          "100": {
+            "agb_mse": 0.06724657983579346,
+            "height_mse": 0.03664693007448352,
+            "mse": 0.051946754955138494
+          },
+          "150": {
+            "agb_mse": 0.08602717524103039,
+            "height_mse": 0.03648006056286198,
+            "mse": 0.061253617901946174
+          },
+          "20": {
+            "agb_mse": 0.027348983073271854,
+            "height_mse": 0.016876494816077236,
+            "mse": 0.022112738944674547
+          },
+          "200": {
+            "agb_mse": 0.09842972144081376,
+            "height_mse": 0.0350601782966725,
+            "mse": 0.06674494986874312
+          },
+          "250": {
+            "agb_mse": 0.10705730125766982,
+            "height_mse": 0.03723992093443708,
+            "mse": 0.07214861109605346
+          },
+          "30": {
+            "agb_mse": 0.03412483320235784,
+            "height_mse": 0.03487969686906466,
+            "mse": 0.03450226503571125
+          },
+          "300": {
+            "agb_mse": 0.11313991029823203,
+            "height_mse": 0.03688680860464581,
+            "mse": 0.07501335945143893
+          },
+          "350": {
+            "agb_mse": 0.11661264956800459,
+            "height_mse": 0.03618500568158254,
+            "mse": 0.07639882762479358
+          },
+          "400": {
+            "agb_mse": 0.1181715247463606,
+            "height_mse": 0.03756982577799492,
+            "mse": 0.07787067526217777
+          },
+          "450": {
+            "agb_mse": 0.1193857881790411,
+            "height_mse": 0.03739981637421691,
+            "mse": 0.078392802276629
+          },
+          "50": {
+            "agb_mse": 0.04709613235312025,
+            "height_mse": 0.05574132716491327,
+            "mse": 0.05141872975901677
+          },
+          "500": {
+            "agb_mse": 0.1215767659722632,
+            "height_mse": 0.03931432369759856,
+            "mse": 0.08044554483493088
+          },
+          "70": {
+            "agb_mse": 0.056395524116765516,
+            "height_mse": 0.044941788481604954,
+            "mse": 0.05066865629918523
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.015065990738106735,
+            "height_mse": 0.029774934201035462,
+            "mse": 0.022420462469571103,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.012149767182047053,
+            "height_mse": 0.028352976457662958,
+            "mse": 0.020251371819855004,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.1828565368713909,
+            "height_mse": 0.04125499481804221,
+            "mse": 0.11205576584471655,
+            "sites": 4045
+          }
+        }
+      },
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/ensemble_full_community_affine.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "bf2e905a854d74e84dce2653724f33313601c3b27cc6b36608149be333e9023b",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/ensemble_full_raw.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "19ff2c0be92e670c949f1668e1601e37705c28af61797d501049dc204744fc3c",
+          "template_exact": true
+        }
+      },
+      "weights": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "experiment": "transfer_20261113_v1",
+  "official_submission": "None; this program never calls Kaggle or selects final submissions",
+  "paired_block_bootstrap": {
+    "blocks": 53,
+    "ci95": [
+      -0.014398713895895286,
+      0.024218115911663472
+    ],
+    "comparison": "full minus curve2; negative favors full",
+    "interpretation": "Experiment audit only; not proof of hidden SSP performance",
+    "mean_delta": 0.0013481146044118557,
+    "replicates": 2000
+  },
+  "runs": {
+    "curve2_seed20261113": {
+      "audit_clean": {
+        "agb_mse": 0.07610163027188686,
+        "height_mse": 0.035788183768464266,
+        "mse": 0.05594490702017556
+      },
+      "audit_encoded_then_decoded": {
+        "agb_mse": 0.07610163497798063,
+        "height_mse": 0.035788189092002945,
+        "mse": 0.05594491203499178
+      },
+      "audit_encoded_without_decoder": {
+        "agb_mse": 0.20041325722207176,
+        "height_mse": 0.22105298681223665,
+        "mse": 0.21073312201715422
+      },
+      "audit_strata": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.020491388800384168,
+            "height_mse": 0.01325788518881698,
+            "mse": 0.016874636994600574
+          },
+          "10": {
+            "agb_mse": 0.025440564494394125,
+            "height_mse": 0.015677042222682167,
+            "mse": 0.020558803358538148
+          },
+          "100": {
+            "agb_mse": 0.06627497014183155,
+            "height_mse": 0.03864197030912453,
+            "mse": 0.05245847022547804
+          },
+          "150": {
+            "agb_mse": 0.08278639456676992,
+            "height_mse": 0.038517915218130576,
+            "mse": 0.06065215489245026
+          },
+          "20": {
+            "agb_mse": 0.03133143162598583,
+            "height_mse": 0.022508754905895694,
+            "mse": 0.026920093265940758
+          },
+          "200": {
+            "agb_mse": 0.09399316626025374,
+            "height_mse": 0.036546809943212744,
+            "mse": 0.06526998810173323
+          },
+          "250": {
+            "agb_mse": 0.10310761389812137,
+            "height_mse": 0.03605236047685299,
+            "mse": 0.06957998718748717
+          },
+          "30": {
+            "agb_mse": 0.03697073312186015,
+            "height_mse": 0.042293363489821434,
+            "mse": 0.03963204830584079
+          },
+          "300": {
+            "agb_mse": 0.10943041619309217,
+            "height_mse": 0.036370048025009385,
+            "mse": 0.07290023210905079
+          },
+          "350": {
+            "agb_mse": 0.1133890545662251,
+            "height_mse": 0.03808599557134183,
+            "mse": 0.07573752506878347
+          },
+          "400": {
+            "agb_mse": 0.11590150519316228,
+            "height_mse": 0.039120967374702824,
+            "mse": 0.07751123628393254
+          },
+          "450": {
+            "agb_mse": 0.11735340659814447,
+            "height_mse": 0.04004001726720831,
+            "mse": 0.07869671193267638
+          },
+          "50": {
+            "agb_mse": 0.047986541123327627,
+            "height_mse": 0.05337134677316274,
+            "mse": 0.05067894394824519
+          },
+          "500": {
+            "agb_mse": 0.11977163134520787,
+            "height_mse": 0.04192393659957364,
+            "mse": 0.08084778397239076
+          },
+          "70": {
+            "agb_mse": 0.057295636149542424,
+            "height_mse": 0.04441434316142809,
+            "mse": 0.050854989655485246
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.02282998258921968,
+            "height_mse": 0.038374798862384665,
+            "mse": 0.030602390725802175,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.020526486685599133,
+            "height_mse": 0.02931378363206903,
+            "mse": 0.024920135158834077,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.1675148180288139,
+            "height_mse": 0.03948612013905232,
+            "mse": 0.10350046908393314,
+            "sites": 4045
+          }
+        }
+      },
+      "roundtrip_max_abs": 0.0003800392150878906,
+      "stress_interpretation": "Known-label encoding stress validates code consistency, not the empirical test decoder",
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.0,
+            "clipped_values": 0,
+            "total_feature_values": 6664680
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/curve2_seed20261113/submission_community_affine.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "bac07d8974f18ef1c5429d90ce0f7302e8756db7a4a2902e65d8063d9f908e7d",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.0,
+            "clipped_values": 0,
+            "total_feature_values": 6664680
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/curve2_seed20261113/submission_raw.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "fbccd6da91c891f6982e8d938bb249a2f0ef6acd3ba9e0c5630dc1293bd377b0",
+          "template_exact": true
+        }
+      }
+    },
+    "curve2_seed20261114": {
+      "audit_clean": {
+        "agb_mse": 0.07331167330857093,
+        "height_mse": 0.03416511884828262,
+        "mse": 0.053738396078426766
+      },
+      "audit_encoded_then_decoded": {
+        "agb_mse": 0.07331167318616003,
+        "height_mse": 0.034165125041161405,
+        "mse": 0.053738399113660705
+      },
+      "audit_encoded_without_decoder": {
+        "agb_mse": 0.20335118748212488,
+        "height_mse": 0.22085136096062397,
+        "mse": 0.21210127422137445
+      },
+      "audit_strata": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.02022498796274525,
+            "height_mse": 0.012047426644682214,
+            "mse": 0.01613620730371373
+          },
+          "10": {
+            "agb_mse": 0.023219842255873056,
+            "height_mse": 0.014605502204821163,
+            "mse": 0.01891267223034711
+          },
+          "100": {
+            "agb_mse": 0.06358368174064262,
+            "height_mse": 0.036684851942211064,
+            "mse": 0.050134266841426835
+          },
+          "150": {
+            "agb_mse": 0.0806744719566086,
+            "height_mse": 0.03687214082031297,
+            "mse": 0.058773306388460775
+          },
+          "20": {
+            "agb_mse": 0.02798458132655757,
+            "height_mse": 0.021127417869793566,
+            "mse": 0.02455599959817557
+          },
+          "200": {
+            "agb_mse": 0.09230857187206455,
+            "height_mse": 0.03501935849309404,
+            "mse": 0.0636639651825793
+          },
+          "250": {
+            "agb_mse": 0.10126076578394289,
+            "height_mse": 0.0347523600533231,
+            "mse": 0.068006562918633
+          },
+          "30": {
+            "agb_mse": 0.033481095890830974,
+            "height_mse": 0.040854238656085014,
+            "mse": 0.037167667273457994
+          },
+          "300": {
+            "agb_mse": 0.10724557457882632,
+            "height_mse": 0.03519513450592387,
+            "mse": 0.0712203545423751
+          },
+          "350": {
+            "agb_mse": 0.1109749173698114,
+            "height_mse": 0.036669367017316296,
+            "mse": 0.07382214219356385
+          },
+          "400": {
+            "agb_mse": 0.11278289720757227,
+            "height_mse": 0.03754325196633821,
+            "mse": 0.07516307458695524
+          },
+          "450": {
+            "agb_mse": 0.11330082021163328,
+            "height_mse": 0.03795771798974211,
+            "mse": 0.0756292691006877
+          },
+          "50": {
+            "agb_mse": 0.04399679805974937,
+            "height_mse": 0.05158637689038039,
+            "mse": 0.04779158747506489
+          },
+          "500": {
+            "agb_mse": 0.11548645360942102,
+            "height_mse": 0.03953929798892843,
+            "mse": 0.07751287579917472
+          },
+          "70": {
+            "agb_mse": 0.05314963980228459,
+            "height_mse": 0.04202233968128677,
+            "mse": 0.047585989741785684
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.023012653507055413,
+            "height_mse": 0.03798485110414715,
+            "mse": 0.03049875230560128,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.020966096605952278,
+            "height_mse": 0.027681631916338267,
+            "mse": 0.024323864261145276,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.15950999086957024,
+            "height_mse": 0.03689620595769214,
+            "mse": 0.0982030984136312,
+            "sites": 4045
+          }
+        }
+      },
+      "roundtrip_max_abs": 0.00035011768341064453,
+      "stress_interpretation": "Known-label encoding stress validates code consistency, not the empirical test decoder",
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.0,
+            "clipped_values": 0,
+            "total_feature_values": 6664680
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/curve2_seed20261114/submission_community_affine.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "348c8b6e49d57797b962a9e8599e1089b0cd068183f47ca3323f49637914acc5",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.0,
+            "clipped_values": 0,
+            "total_feature_values": 6664680
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/curve2_seed20261114/submission_raw.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "2bc9cecc498704a490fb08bd36e17fc693cfeee471c11ea712cffa088c2b975d",
+          "template_exact": true
+        }
+      }
+    },
+    "full_seed20261113": {
+      "audit_clean": {
+        "agb_mse": 0.07520697669823385,
+        "height_mse": 0.03359439967853125,
+        "mse": 0.05440068818838254
+      },
+      "audit_encoded_then_decoded": {
+        "agb_mse": 0.07520697720804012,
+        "height_mse": 0.03359439991331471,
+        "mse": 0.05440068856067742
+      },
+      "audit_encoded_without_decoder": {
+        "agb_mse": 0.15019087355985603,
+        "height_mse": 0.0797966138496275,
+        "mse": 0.11499374370474177
+      },
+      "audit_strata": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.015991404321071996,
+            "height_mse": 0.008485760352508876,
+            "mse": 0.012238582336790435
+          },
+          "10": {
+            "agb_mse": 0.02037357521407765,
+            "height_mse": 0.010570349809348668,
+            "mse": 0.015471962511713159
+          },
+          "100": {
+            "agb_mse": 0.06643431312533128,
+            "height_mse": 0.0358631987342022,
+            "mse": 0.051148755929766726
+          },
+          "150": {
+            "agb_mse": 0.08483706443605785,
+            "height_mse": 0.03603992622596532,
+            "mse": 0.060438495331011595
+          },
+          "20": {
+            "agb_mse": 0.026113117739302222,
+            "height_mse": 0.01736110352389443,
+            "mse": 0.02173711063159833
+          },
+          "200": {
+            "agb_mse": 0.09678908602691122,
+            "height_mse": 0.034976687015604316,
+            "mse": 0.06588288652125776
+          },
+          "250": {
+            "agb_mse": 0.1051805574220961,
+            "height_mse": 0.03733066577004487,
+            "mse": 0.07125561159607047
+          },
+          "30": {
+            "agb_mse": 0.0329405128169582,
+            "height_mse": 0.034859162768938946,
+            "mse": 0.03389983779294856
+          },
+          "300": {
+            "agb_mse": 0.11115562727172341,
+            "height_mse": 0.037003794973316635,
+            "mse": 0.07407971112252003
+          },
+          "350": {
+            "agb_mse": 0.11447060905517295,
+            "height_mse": 0.036463083779970824,
+            "mse": 0.0754668464175719
+          },
+          "400": {
+            "agb_mse": 0.115810745058831,
+            "height_mse": 0.037776377723571265,
+            "mse": 0.07679356139120112
+          },
+          "450": {
+            "agb_mse": 0.11693813447762333,
+            "height_mse": 0.03771083991541008,
+            "mse": 0.0773244871965167
+          },
+          "50": {
+            "agb_mse": 0.04630671207716052,
+            "height_mse": 0.055044982215044364,
+            "mse": 0.05067584714610245
+          },
+          "500": {
+            "agb_mse": 0.11899212920626734,
+            "height_mse": 0.03977907843498859,
+            "mse": 0.07938560382062797
+          },
+          "70": {
+            "agb_mse": 0.055771062224922605,
+            "height_mse": 0.04465098393515937,
+            "mse": 0.050211023080041
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.015266550545191389,
+            "height_mse": 0.03014452673635277,
+            "mse": 0.02270553864077208,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.012868759701562014,
+            "height_mse": 0.028668237139758575,
+            "mse": 0.020768498420660298,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.1778915268642384,
+            "height_mse": 0.04069149853099185,
+            "mse": 0.10929151269761511,
+            "sites": 4045
+          }
+        }
+      },
+      "roundtrip_max_abs": 0.00017642974853515625,
+      "stress_interpretation": "Known-label encoding stress validates code consistency, not the empirical test decoder",
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.062480874883841936,
+            "clipped_values": 13984605,
+            "total_feature_values": 223822170
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/full_seed20261113/submission_community_affine.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "4b2a9e661f4cd010f4cbe2531b61e4d6fa94ef52fdedcd23c1e100542b74680e",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.062480874883841936,
+            "clipped_values": 13984605,
+            "total_feature_values": 223822170
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/full_seed20261113/submission_raw.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "36ab889f60ace7bfa6a3b54012be0f54485d157d211e9ce2ccb20bb609d9ce4d",
+          "template_exact": true
+        }
+      }
+    },
+    "full_seed20261114": {
+      "audit_clean": {
+        "agb_mse": 0.07958736259805871,
+        "height_mse": 0.03443578126686737,
+        "mse": 0.05701157193246304
+      },
+      "audit_encoded_then_decoded": {
+        "agb_mse": 0.0795873623460873,
+        "height_mse": 0.034435781314531684,
+        "mse": 0.0570115718303095
+      },
+      "audit_encoded_without_decoder": {
+        "agb_mse": 0.16736707995927283,
+        "height_mse": 0.0812893785306465,
+        "mse": 0.12432822924495965
+      },
+      "audit_strata": {
+        "by_age": {
+          "1": {
+            "agb_mse": 0.018795556076993427,
+            "height_mse": 0.008405760019264422,
+            "mse": 0.013600658048128926
+          },
+          "10": {
+            "agb_mse": 0.023397980359725016,
+            "height_mse": 0.010516900753529368,
+            "mse": 0.016957440556627193
+          },
+          "100": {
+            "agb_mse": 0.06924867142731718,
+            "height_mse": 0.038587189674595,
+            "mse": 0.05391793055095609
+          },
+          "150": {
+            "agb_mse": 0.08867197382732193,
+            "height_mse": 0.0381617775153055,
+            "mse": 0.06341687567131374
+          },
+          "20": {
+            "agb_mse": 0.029141697191715565,
+            "height_mse": 0.01675971475131651,
+            "mse": 0.022950705971516036
+          },
+          "200": {
+            "agb_mse": 0.10166652538306986,
+            "height_mse": 0.0361995678581293,
+            "mse": 0.06893304662059957
+          },
+          "250": {
+            "agb_mse": 0.11061189149035493,
+            "height_mse": 0.03811029180515797,
+            "mse": 0.07436109164775645
+          },
+          "30": {
+            "agb_mse": 0.0359400934060323,
+            "height_mse": 0.03529368152113382,
+            "mse": 0.035616887463583054
+          },
+          "300": {
+            "agb_mse": 0.1168773564226683,
+            "height_mse": 0.037782130518388024,
+            "mse": 0.07732974347052814
+          },
+          "350": {
+            "agb_mse": 0.1205720988737631,
+            "height_mse": 0.036979198558771735,
+            "mse": 0.07877564871626741
+          },
+          "400": {
+            "agb_mse": 0.1224005644776832,
+            "height_mse": 0.03848498323993928,
+            "mse": 0.08044277385881124
+          },
+          "450": {
+            "agb_mse": 0.1237413872343227,
+            "height_mse": 0.038262243846881074,
+            "mse": 0.08100181554060189
+          },
+          "50": {
+            "agb_mse": 0.048669987527840575,
+            "height_mse": 0.05694204155452999,
+            "mse": 0.05280601454118528
+          },
+          "500": {
+            "agb_mse": 0.12609617113541,
+            "height_mse": 0.040066620779525594,
+            "mse": 0.08308139595746782
+          },
+          "70": {
+            "agb_mse": 0.05797848413666246,
+            "height_mse": 0.04598461660654297,
+            "mse": 0.05198155037160272
+          }
+        },
+        "by_climate_distance_regime": {
+          "0": {
+            "agb_mse": 0.015304455002212298,
+            "height_mse": 0.030035492302670542,
+            "mse": 0.02266997365244142,
+            "sites": 3198
+          },
+          "1": {
+            "agb_mse": 0.011774474316472296,
+            "height_mse": 0.028705337916792376,
+            "mse": 0.020239906116632334,
+            "sites": 3588
+          },
+          "2": {
+            "agb_mse": 0.1905612517564886,
+            "height_mse": 0.042997698410889754,
+            "mse": 0.11677947508368916,
+            "sites": 4045
+          }
+        }
+      },
+      "roundtrip_max_abs": 0.00013566017150878906,
+      "stress_interpretation": "Known-label encoding stress validates code consistency, not the empirical test decoder",
+      "test_candidates": {
+        "community_affine": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.062480874883841936,
+            "clipped_values": 13984605,
+            "total_feature_values": 223822170
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/full_seed20261114/submission_community_affine.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "137466fe86000d160ded4c6b14117d40ce97115dd38a946b6b7303608c7aa966",
+          "template_exact": true
+        },
+        "raw": {
+          "columns": [
+            "id",
+            "height",
+            "agb"
+          ],
+          "feature_clipping": {
+            "clipped_fraction": 0.062480874883841936,
+            "clipped_values": 13984605,
+            "total_feature_values": 223822170
+          },
+          "file": "/srv/ai-data-250-a/ieee-carbon/research/transfer_20261113/run/full_seed20261114/submission_raw.csv",
+          "finite": true,
+          "normalization": "height/10.90645, agb/3.39567",
+          "rows": 185130,
+          "sha256": "2eae6597962dfadc64258727e8ba415df7305ac7ef8f70fe43932d3b6735ee62",
+          "template_exact": true
+        }
+      }
+    }
+  }
+}
