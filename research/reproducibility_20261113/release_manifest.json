@@ -1,0 +1,267 @@
+{
+  "status": "weights_complete",
+  "final_prediction_verification": "Pending separate reproduction and final CSV comparison.",
+  "neural_models": 4,
+  "boosters": 8,
+  "reservoirs": 1,
+  "files": {
+    "README.md": {
+      "bytes": 14590,
+      "sha256": "ed8e198c45c276b1e99167504a6512643674ad0ff201f51a4e64ff20461c69ea"
+    },
+    "build_release_bundle.py": {
+      "bytes": 5436,
+      "sha256": "5d22b61850f21b3f7d706c51620ec4f5036a94120db603d2d65631d1e2d0e2f4"
+    },
+    "compose_champion.py": {
+      "bytes": 13089,
+      "sha256": "619641079afa5d07c9e616a15b5ce25045097ac07ecf43c2c1ca89bd6e9097df"
+    },
+    "configuration/S1109_composition_manifest.json": {
+      "bytes": 8562,
+      "sha256": "b9f1bc535ad81c1edd31e9847b47a267327f3bee723487dc2eec43e4c940ee38"
+    },
+    "configuration/frozen_booster_recipes.json": {
+      "bytes": 2104,
+      "sha256": "fcf25f3624f9ef3d908460c57c55e467530e8d607e4c30ad211aeb4428c03672"
+    },
+    "dependencies/lightgbm/LICENSE": {
+      "bytes": 1083,
+      "sha256": "b5cb7ff7859e7d282d98fc43ab081b0dda5dc659dc3385cf65740c759a7e6a6c"
+    },
+    "dependencies/lightgbm/VERSION.txt": {
+      "bytes": 6,
+      "sha256": "656cd3a27fe3b73475a1fc9becaf4a4d06d25b482904d8dab14429787a23657d"
+    },
+    "dependencies/lightgbm/__init__.py": {
+      "bytes": 1567,
+      "sha256": "c7c0f7b3d82778b4b88337ad921bfa91d92f68a362e223e3b4877759a40d8c0c"
+    },
+    "dependencies/lightgbm/basic.py": {
+      "bytes": 204937,
+      "sha256": "b8ccce4724edd38ff32a947b628a8718d314f5f5811be9c078b13b3d82d260bd"
+    },
+    "dependencies/lightgbm/callback.py": {
+      "bytes": 20354,
+      "sha256": "63b8ebfd530fd258200e811e09229666945ca1795987616602c44b603cbba463"
+    },
+    "dependencies/lightgbm/compat.py": {
+      "bytes": 11963,
+      "sha256": "4b3dfeb7d4f1d254acbb217b7a010b3240936cea015d4554340b76429176ed12"
+    },
+    "dependencies/lightgbm/dask.py": {
+      "bytes": 67016,
+      "sha256": "69aa081a0ba8014dc53291722d383c3d6ecce305a2b2f2ee8aa77edd1864589b"
+    },
+    "dependencies/lightgbm/engine.py": {
+      "bytes": 35494,
+      "sha256": "c5010abf6bef08f407b64d4b1585bd18875213d594a7f068d9ddfc8bf3b47753"
+    },
+    "dependencies/lightgbm/lib/lib_lightgbm.so": {
+      "bytes": 10116688,
+      "sha256": "6a12e1a7b13824d14c252d2a4d2e36af467383331a114eb0e7448eecbf02d7b1"
+    },
+    "dependencies/lightgbm/libpath.py": {
+      "bytes": 1510,
+      "sha256": "ee52bd73ce3a7730761b94c84d554818913e70aae1b8d03d83a770ad8b4e3890"
+    },
+    "dependencies/lightgbm/plotting.py": {
+      "bytes": 32561,
+      "sha256": "c69f2e312cf1c3367e98166b6407546b85c2f77f581e1fd4ad82bbd92566db4c"
+    },
+    "dependencies/lightgbm/py.typed": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dependencies/lightgbm/sklearn.py": {
+      "bytes": 80000,
+      "sha256": "9a7dc662c18746b943423ca63768597930e02ed91eeba8a63ef35f16270d6e9f"
+    },
+    "infer_champion_dynamics.py": {
+      "bytes": 14355,
+      "sha256": "721a3c043f2175c26673111fd33a271bc114d02ced20c26eee529fe4aefaa37e"
+    },
+    "models/S06_nn_clamp.pt": {
+      "bytes": 2415932,
+      "sha256": "5eb58283e00444ce11dec1a0c542425a224d2b0711d7c7a80dd8242de454b23d"
+    },
+    "models/boosters/C01_affine_coefficients.npy": {
+      "bytes": 608,
+      "sha256": "9dff5eeba981c627f3b86b2ae3f993e1e9c799b033869ed75c80daf2c8e60601"
+    },
+    "models/boosters/H2_agb.txt": {
+      "bytes": 3538763,
+      "sha256": "31721e38bed0075dcc7f6b3a8164292ad73449324df2c93bd03d18942b32df73"
+    },
+    "models/boosters/H2_height.txt": {
+      "bytes": 3575449,
+      "sha256": "170ad0437ec01352557bf3203ce3aab71a3aa38fbd3c85c590b23d435c015adc"
+    },
+    "models/boosters/H3_agb.txt": {
+      "bytes": 2404939,
+      "sha256": "163684a2c40192153b039aa8c1bd78e6a5085f345cf42e719d8af4f7cc80d3d4"
+    },
+    "models/boosters/H3_height.txt": {
+      "bytes": 2407877,
+      "sha256": "d1c85ce0d640b31f112988102a7ded87295bafa8fd64087b7399523a040405ea"
+    },
+    "models/boosters/L3_aff_agb.txt": {
+      "bytes": 3021564,
+      "sha256": "e627e0812d993895a80d4a69aef5e5a88c295a3c93248d9cb7f7a63dee18a1bd"
+    },
+    "models/boosters/L3_aff_height.txt": {
+      "bytes": 3016528,
+      "sha256": "3e8159057322af636e05afb2602fc8813de33152677200993477891c2e54180f"
+    },
+    "models/boosters/L3_nc_agb.txt": {
+      "bytes": 2930689,
+      "sha256": "cb23c22e10db03ee176fd9e1baa117e8a36d7eeb4898b96b3f60b19a71afa328"
+    },
+    "models/boosters/L3_nc_height.txt": {
+      "bytes": 2963629,
+      "sha256": "cb8142173931a2a371f113bab5aa6fd5f99cad0fb33d288421b03445a35b8cb6"
+    },
+    "models/boosters/booster_recovery_report.json": {
+      "bytes": 8810,
+      "sha256": "cda470dab8b65ccccc73f60389d1e3a119b3bc284c234089d50bf165aa98073b"
+    },
+    "models/boosters/dynamics_preprocessing.npz": {
+      "bytes": 4502,
+      "sha256": "808574ae2e12bf84ef2695c46d372040f3c463551ed69a603010d59baff017bc"
+    },
+    "models/boosters/quantile_map.npz": {
+      "bytes": 3378482,
+      "sha256": "a406663080e391c4099027f1eb79c422160008477e3cdcdfe3811898fdc210bd"
+    },
+    "models/dynamics/dynamics_preprocessing.npz": {
+      "bytes": 4502,
+      "sha256": "808574ae2e12bf84ef2695c46d372040f3c463551ed69a603010d59baff017bc"
+    },
+    "models/dynamics/dynamics_recovery_report.json": {
+      "bytes": 8508,
+      "sha256": "f3b22bc96c6b2d928b70df93e347e5ffd88bb0d40c147ffb311d13e986417eaa"
+    },
+    "models/dynamics/neural/ens_s2.pt": {
+      "bytes": 2415977,
+      "sha256": "8932fc448925f26d7a8102a70ff8b76779bb003fc234600a1f6c9b0a3f487a34"
+    },
+    "models/dynamics/neural/ens_s2_recovery.json": {
+      "bytes": 1374,
+      "sha256": "9cd1a637b5f9bcabfc39dee7b652c25cd3a6d5d0a6afbee7bb598426897c8626"
+    },
+    "models/dynamics/neural/ens_s2_training.json": {
+      "bytes": 3181,
+      "sha256": "6accb5e466838cb74b11feba5d42b1230726b3d515e8d3190cd2f38b23111d9d"
+    },
+    "models/dynamics/neural/ens_s3.pt": {
+      "bytes": 2415977,
+      "sha256": "c1b48646b3772568ab48b43a6f08cca7be3ec55b12d44260181a40db5c8f8310"
+    },
+    "models/dynamics/neural/ens_s3_recovery.json": {
+      "bytes": 1375,
+      "sha256": "e65cee8c2f6bd809dd0a896ba5acd242cbe3acb131eb334942ab7930c33b4f94"
+    },
+    "models/dynamics/neural/ens_s3_training.json": {
+      "bytes": 3183,
+      "sha256": "7e5c035385ad1cb022d09dece0b5dec644b699b932b5b80ef02dc50bd54b4b64"
+    },
+    "models/dynamics/neural/ens_s4.pt": {
+      "bytes": 2415977,
+      "sha256": "a178b4ff103396bc8b653878d833d7d2b088bd582b848de4351c8f3890acc08e"
+    },
+    "models/dynamics/neural/ens_s4_recovery.json": {
+      "bytes": 1374,
+      "sha256": "f8cf5906c7c7253aadb4b51dae2946107040bd2164808e9468e46e8ef8481adf"
+    },
+    "models/dynamics/neural/ens_s4_training.json": {
+      "bytes": 3180,
+      "sha256": "b28a81ad7ba2866a74f9678e59d61a7d33c20e49c1fd29959a5bc7ee44d7e087"
+    },
+    "models/dynamics/recovery_environment.json": {
+      "bytes": 2783,
+      "sha256": "f6caf8cfdd70713ac57ae6d60b1b7e7bd9e297aa252a71b8cb36a8bb115fb0c2"
+    },
+    "models/dynamics/reservoir/S03_hrc_n400.npz": {
+      "bytes": 888828,
+      "sha256": "002e9f0aaad05f99b976890640864ff455d7220e8b91da57f7d86e1a42468ae0"
+    },
+    "models/dynamics/reservoir/reservoir_recovery.json": {
+      "bytes": 884,
+      "sha256": "b5cab33314664492a974e2200a61ac8962c1e22111bbc96fa527defdbaffde04"
+    },
+    "prepare_official_data.py": {
+      "bytes": 5456,
+      "sha256": "6fa16bf73ff1239fc9b034556c51d127c9271c315d925c2fe29fd9d44655425a"
+    },
+    "reproduce_champion.py": {
+      "bytes": 8053,
+      "sha256": "bfc7cabe83b3944bc3e9e318dcc2fe4af816ee59eada454c4061c9b9944769c3"
+    },
+    "requirements.txt": {
+      "bytes": 91,
+      "sha256": "f9079a4b5d1413f619201dfa3faa1eafeeda0eb7b9a70dd1001c9ae04b1b098d"
+    },
+    "reservoir_source/holographic_reservoir/LICENSE": {
+      "bytes": 1279,
+      "sha256": "4957ea1e328bb954d9e07d14373c855948c7ad67b09456eacbfada02eaebdf30"
+    },
+    "reservoir_source/holographic_reservoir/__init__.py": {
+      "bytes": 1598,
+      "sha256": "5e2b93c7d8ab79b7bc4f37ab6db06b6243f456af0f0efa12a7d4bfdc83e408d2"
+    },
+    "reservoir_source/holographic_reservoir/arc_contract.py": {
+      "bytes": 6529,
+      "sha256": "f8bf49c4ed7baaa38e07470c2e16e1d0c83b39aae0cf8e74374a5c4d6b9003db"
+    },
+    "reservoir_source/holographic_reservoir/arc_solver.py": {
+      "bytes": 4487,
+      "sha256": "b4f01f2e16b7336b62fe1a6c54b0f76dae5d04c00ee34dc7b6a48cd353e1eb04"
+    },
+    "reservoir_source/holographic_reservoir/backends.py": {
+      "bytes": 4573,
+      "sha256": "2a7ff2b617cfc721240e0cfc8d7d529a66572d50462d03aa75296ccf67bebc8b"
+    },
+    "reservoir_source/holographic_reservoir/cli.py": {
+      "bytes": 3554,
+      "sha256": "2d706a2b0e9cd81d8886a951b368398ffc4eae79cc06dcf4fc434321355f75ec"
+    },
+    "reservoir_source/holographic_reservoir/model.py": {
+      "bytes": 5185,
+      "sha256": "b1dcb8c5090bcd7b765c20eb4cec77393bdfdb82b42debdffe5f8e864a4e6c07"
+    },
+    "restore_champion_boosters.py": {
+      "bytes": 24660,
+      "sha256": "94cc354e6c0313260478ee2b3eb1c72a86b5a0d9709a7ea153868f71c7e0e764"
+    },
+    "restore_champion_dynamics.py": {
+      "bytes": 19573,
+      "sha256": "2c11895162a07fce26d3ab57875a2450e868329d0c23810fc6d453625ae82183"
+    },
+    "train_champion_dynamics.py": {
+      "bytes": 9867,
+      "sha256": "ddf63d71f84fd8029a8aea0a1be829895462c67832a78bee13aeac2481bae663"
+    },
+    "training_source/common.py": {
+      "bytes": 4109,
+      "sha256": "521fa79880e3f60d6298b52e9b8e1244b05cc5b7235748ca909508ee24aa2266"
+    },
+    "training_source/dataset.py": {
+      "bytes": 3391,
+      "sha256": "7ddbb0d3a522e79c1b76cafe4d7d11d20c53aea23b2f9ebe3d8475f42023cf4a"
+    },
+    "training_source/hrc_onestep.py": {
+      "bytes": 13261,
+      "sha256": "0555cbe103385974564d69aa85eaaec40ab07a56ecb85ea0ec5558532fdea32d"
+    },
+    "training_source/nn_onestep.py": {
+      "bytes": 10394,
+      "sha256": "b5daad9b5522b9b3cb778169b0402bcc0ea0296e548673b378f2555d460c724d"
+    },
+    "verify_champion.py": {
+      "bytes": 2890,
+      "sha256": "de5fc4a5b20600fb264eda9e4a6f137631570a50b3df13e3b7c6bca1f7265e2c"
+    }
+  },
+  "historical_prediction_arrays_packaged": false,
+  "training_runner_sha256": "2c11895162a07fce26d3ab57875a2450e868329d0c23810fc6d453625ae82183"
+}
