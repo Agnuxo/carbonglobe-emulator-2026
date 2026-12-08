@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "poisoned_cwd_src_bypassed": true,
+  "loaded_modules": {
+    "common": {
+      "file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/common.py",
+      "sha256": "521fa79880e3f60d6298b52e9b8e1244b05cc5b7235748ca909508ee24aa2266"
+    },
+    "dataset": {
+      "file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/dataset.py",
+      "sha256": "7ddbb0d3a522e79c1b76cafe4d7d11d20c53aea23b2f9ebe3d8475f42023cf4a"
+    },
+    "hrc_onestep": {
+      "file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/hrc_onestep.py",
+      "sha256": "0555cbe103385974564d69aa85eaaec40ab07a56ecb85ea0ec5558532fdea32d"
+    },
+    "nn_onestep": {
+      "file": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/legacy_source/nn_onestep.py",
+      "sha256": "b5daad9b5522b9b3cb778169b0402bcc0ea0296e548673b378f2555d460c724d"
+    }
+  },
+  "device": "cpu",
+  "threads": 2,
+  "forward_shape": [
+    2,
+    7
+  ],
+  "gpu_initialized": false,
+  "wrapper_sha256": "ddf63d71f84fd8029a8aea0a1be829895462c67832a78bee13aeac2481bae663"
+}

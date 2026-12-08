@@ -1,0 +1,24 @@
+{
+  "historical": {
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0"
+  },
+  "clone": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2"
+  },
+  "identical_precision": {
+    "allow_tf32_matmul": false,
+    "allow_tf32_cudnn": true,
+    "float32_matmul_precision": "highest",
+    "deterministic_algorithms": false,
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "cublas_workspace_config": null
+  },
+  "chunks": {
+    "neural": 96,
+    "reservoir": 120
+  },
+  "source": "Read-only checks of both actual Python runtimes on 2026-11-13; original sources contain no overriding flags."
+}

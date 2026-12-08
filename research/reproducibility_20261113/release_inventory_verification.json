@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "verified_files": 64,
+  "manifest_sha256": "7a646394e23d81377f4385fdbcec8d9382095902eb941a2062cb21159f71d14c",
+  "uncompressed_bytes": 48595140,
+  "entrypoint_sha256": "bfc7cabe83b3944bc3e9e318dcc2fe4af816ee59eada454c4061c9b9944769c3",
+  "portable_training_sha256": "ddf63d71f84fd8029a8aea0a1be829895462c67832a78bee13aeac2481bae663",
+  "training_runner_sha256": "2c11895162a07fce26d3ab57875a2450e868329d0c23810fc6d453625ae82183",
+  "release": "/srv/ai-data-250-a/ieee-carbon/research/reproducibility_20261113/release_bundle"
+}
