@@ -1,0 +1,34 @@
+{
+  "arm": "state_shape",
+  "code_sha256": "186f462a8f36eed4d644098613fddb6faaeeddf7a98672c85c8fb3ab0f075fe7",
+  "columns": [
+    "id",
+    "height",
+    "agb"
+  ],
+  "competition_deadline_applied": false,
+  "environment": {
+    "device_type": "cpu",
+    "num_threads": 4,
+    "packages": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.5.4",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "platform": "Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "file": "/srv/ai-data-250-a/ieee-carbon/research/age_specialists_20261113_v1/replay_state_shape_affine.csv",
+  "finite": true,
+  "gpu_used": false,
+  "normalization": "height/10.90645, agb/3.39567",
+  "rows": 185130,
+  "saved_weights_inference": true,
+  "sha256": "295d174f4d17445783d5f686746730cd52a81e74b6b62068aad5aac861dfe5aa",
+  "study": "age_specialists_20261113_v1",
+  "template_exact": true,
+  "training_data_accessed": false,
+  "training_performed": false,
+  "transform": "community_affine"
+}
