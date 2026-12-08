@@ -1,0 +1,42 @@
+{
+  "checks": [
+    "frozen engine hash verification",
+    "real native inference for both families",
+    "two seeded synthetic checkpoints per family",
+    "185130-row template contract",
+    "float64 mean and float32 result",
+    "exact CPU CSV replay",
+    "CLI mismatch exit2",
+    "failed CSV preserved",
+    "numerical diff identifies one changed height value",
+    "CUDA denied before initialization when reserved UUID is absent"
+  ],
+  "created_utc": "2026-11-13T14:20:28.069911+00:00",
+  "cuda_initialized": false,
+  "device": "cpu",
+  "families": {
+    "aux_shape": {
+      "csv_sha256": "b9afab024c692595f719aa03a21053bfc6e2c3d0378a4cc6aabccf469478add6",
+      "exact_cpu_replay_passed": true,
+      "rows": 185130
+    },
+    "transfer": {
+      "csv_sha256": "56a8ac90bad977b9f602f6709a1df47e509b3335de1b05157680a17e0e86a585",
+      "exact_cpu_replay_passed": true,
+      "rows": 185130
+    }
+  },
+  "gpu_used": false,
+  "helper_sha256": "07a22ba119892bd7197a5402a3f955ff68b85330450271d28852a86e27a8291a",
+  "mismatch_gate": {
+    "csv_preserved": true,
+    "different_values_by_target": [
+      1,
+      0
+    ],
+    "exit_code": 2
+  },
+  "passed": true,
+  "real_training_data_accessed": false,
+  "training_performed": false
+}

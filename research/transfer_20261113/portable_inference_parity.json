@@ -1,0 +1,77 @@
+{
+  "created_utc": "2026-11-13T14:32:47.422651+00:00",
+  "cuda_initialized": false,
+  "device": "cpu",
+  "entrypoint_sha256": "595a3382548b770019842249028c7254e642af83cc6c4dfe3934ba64aff5ead9",
+  "gpu_used": false,
+  "mismatch_exit2_and_csv_preserved": true,
+  "mission_uuid_guard_passed": true,
+  "module_sha256": "8d03ba50841828ca27e20661b9a02aa6aaeb034409defd6db3245a03f4b6fe5f",
+  "monotonic_timeout_passed": true,
+  "parity": [
+    {
+      "arm": "curve2",
+      "exact": true,
+      "family": "transfer",
+      "maximum_absolute_difference": 0.0,
+      "sites": 259,
+      "transform": "raw"
+    },
+    {
+      "arm": "curve2",
+      "exact": true,
+      "family": "transfer",
+      "maximum_absolute_difference": 0.0,
+      "sites": 259,
+      "transform": "community_affine"
+    },
+    {
+      "arm": "full",
+      "exact": true,
+      "family": "transfer",
+      "maximum_absolute_difference": 0.0,
+      "sites": 259,
+      "transform": "raw"
+    },
+    {
+      "arm": "full",
+      "exact": true,
+      "family": "transfer",
+      "maximum_absolute_difference": 0.0,
+      "sites": 259,
+      "transform": "community_affine"
+    },
+    {
+      "arm": "curve2_aux_shape",
+      "exact": true,
+      "family": "aux_shape",
+      "maximum_absolute_difference": 0.0,
+      "sites": 259,
+      "transform": "raw"
+    },
+    {
+      "arm": "curve2_aux_shape",
+      "exact": true,
+      "family": "aux_shape",
+      "maximum_absolute_difference": 0.0,
+      "sites": 259,
+      "transform": "community_affine"
+    }
+  ],
+  "passed": true,
+  "real_training_data_accessed": false,
+  "signal_cancellation_passed": true,
+  "standalone_bundle": {
+    "exact_csv_against_frozen_engines": true,
+    "files": [
+      "carbon_inference.py",
+      "predict_submission.py"
+    ],
+    "rows": 185130,
+    "sha256": "b9afab024c692595f719aa03a21053bfc6e2c3d0378a4cc6aabccf469478add6",
+    "source_engines_present": false,
+    "training_arrays_present": false
+  },
+  "training_performed": false,
+  "unchanged_pure_function_ast_count": 21
+}
