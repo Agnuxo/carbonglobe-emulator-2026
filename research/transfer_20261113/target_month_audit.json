@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "authority": "Original glob_Y age files, year40, December index11, height/agb channels0/1",
+  "comparison": "All 54152 sites and all 15 ages, not a sample",
+  "tolerance_atol": 1e-06,
+  "cached_shape": [
+    54152,
+    15,
+    41,
+    7
+  ],
+  "ages": [
+    {
+      "age": 1,
+      "raw_file": "E:\\carbonglobe\\glob_Y001.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 10,
+      "raw_file": "E:\\carbonglobe\\glob_Y010.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 20,
+      "raw_file": "E:\\carbonglobe\\glob_Y020.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 30,
+      "raw_file": "E:\\carbonglobe\\glob_Y030.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 50,
+      "raw_file": "E:\\carbonglobe\\glob_Y050.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 70,
+      "raw_file": "E:\\carbonglobe\\glob_Y070.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 100,
+      "raw_file": "E:\\carbonglobe\\glob_Y100.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 150,
+      "raw_file": "E:\\carbonglobe\\glob_Y150.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 200,
+      "raw_file": "E:\\carbonglobe\\glob_Y200.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 250,
+      "raw_file": "E:\\carbonglobe\\glob_Y250.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 300,
+      "raw_file": "E:\\carbonglobe\\glob_Y300.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 350,
+      "raw_file": "E:\\carbonglobe\\glob_Y350.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 400,
+      "raw_file": "E:\\carbonglobe\\glob_Y400.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 450,
+      "raw_file": "E:\\carbonglobe\\glob_Y450.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    },
+    {
+      "age": 500,
+      "raw_file": "E:\\carbonglobe\\glob_Y500.npy",
+      "raw_size": 745998080,
+      "cached_december40_max_abs": 0.0,
+      "cached_december0_max_abs": 0.0,
+      "cached_y40_max_abs": 0.0,
+      "cached_y0_max_abs": 0.0,
+      "january_vs_december40_max_abs": 0.0
+    }
+  ],
+  "cache_sha256": {
+    "train_ydec.npy": "f66fb9b6c11dc086753aa0c34f5d5d103b09808004fc7511b8e9e240386f8a5a",
+    "train_y0.npy": "d5df188efe66564a56162c91cf2f772c17800a8b08ece55ba44f9544a3d78654",
+    "train_y40.npy": "102deb8f254f90ace3c08ae12eb7aa7015f8e2eaeeb29b0f2cdce5b8a127f57e"
+  }
+}
