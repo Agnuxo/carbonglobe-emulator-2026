@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-11-13T14:55:06.394Z",
+  "source": "Read-only SHA-256 scan of /srv/ai-data-250-a/ieee-carbon/data on the clone",
+  "process_id": 49424,
+  "files": {
+    "ssp126_test_y0.npy": {
+      "bytes": 2591948,
+      "sha256": "05eed0cd1703ba1ab764e62288d94067c9403b1e58b53b7060ad1af2770229ad"
+    },
+    "ssp585_test_y0.npy": {
+      "bytes": 2591948,
+      "sha256": "d36eb73b00816575e0b110747e6eaa41955efd023865109cecf868cd0f6fe790"
+    },
+    "test_xann_ssp126.npy": {
+      "bytes": 134281088,
+      "sha256": "1ec0136c9168c8cc3c93ce6c8fbbb342b8f94826bc55d8466ea8793f8507f7d3"
+    },
+    "test_xann_ssp585.npy": {
+      "bytes": 134281088,
+      "sha256": "70b8eb3eb4d7efb0108bd780161d47250f80323a6fb5483fbf21ce7d5c13723d"
+    },
+    "sample_submission.csv": {
+      "bytes": 4508571,
+      "sha256": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436"
+    }
+  }
+}

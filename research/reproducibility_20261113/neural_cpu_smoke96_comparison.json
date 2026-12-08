@@ -1,0 +1,30 @@
+{
+  "scope": "96 sites per SSP, CPU two threads, saved seed1 checkpoint, standalone inference",
+  "checks": {
+    "S06_nn_clamp_raw": {
+      "max_absolute_native": 4.984154884049574e-06,
+      "max_absolute_normalized": 4.984154884049574e-06,
+      "mean_squared_difference_normalized": 3.8835751008434725e-12,
+      "exact": false
+    },
+    "S06_nn_clamp_stat": {
+      "max_absolute_native": 4.212751753301935e-06,
+      "max_absolute_normalized": 4.212751753301935e-06,
+      "mean_squared_difference_normalized": 5.0168545207379456e-12,
+      "exact": false
+    },
+    "E_map_raw": {
+      "max_absolute_native": 0.0,
+      "max_absolute_normalized": 0.0,
+      "mean_squared_difference_normalized": 0.0,
+      "exact": true
+    },
+    "E_aff_raw": {
+      "max_absolute_native": 0.0,
+      "max_absolute_normalized": 0.0,
+      "mean_squared_difference_normalized": 0.0,
+      "exact": true
+    }
+  },
+  "training_performed": false
+}
