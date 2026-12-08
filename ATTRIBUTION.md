@@ -1,0 +1,63 @@
+# Third-party components, data and research attribution
+
+This project's original code is distributed under the repository's MIT license. Data, official benchmark materials, community notebooks and software dependencies retain their own terms. The notices below distinguish a reference or methodological idea from code reuse; this repository does not relicense external work.
+
+## Official data and benchmark references
+
+Competition data are not redistributed.
+
+- **CarbonGlobe**, by Zhihao Wang, Lei Ma, George Hurtt, Xiaowei Jia, Yanhua Li, Ruohan Li, Zhili Li, Shuo Xu and Yiqun Xie, is the NeurIPS 2025 Datasets and Benchmarks source benchmark used for training. Primary references are the [project website](https://zhwang0.github.io/carbon-globe-website/), [paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/0b82662b6c32e887bb252a74d8cb2d5e-Paper-Datasets_and_Benchmarks_Track.pdf), [official dataset](https://www.kaggle.com/datasets/zhihaow/carbonglobe) and [official repository](https://github.com/zhwang0/carbon-globe).
+- **IEEE BigData Cup 2026 — AI Emulation Challenge** supplies the SSP test data and evaluation contract. See the [official overview](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge/overview), [data page](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge/data) and [competition rules](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge/rules). The competition-specific data terms state "Use, Non-Commercial and Academic Research Only"; participants must follow the applicable dataset and competition terms.
+- The organizers' `01_data_tutorial.ipynb`, linked from the official overview, is the source for the data layout and December-of-year-40 target convention. The project's full target audit checks the derived caches against the original `glob_Y` files.
+- The targets come from the **Ecosystem Demography (ED)** process-based model. This project emulates its outputs; it does not redistribute the simulator.
+
+The official CarbonGlobe repository's [LICENSE.txt](https://github.com/zhwang0/carbon-globe/blob/main/LICENSE.txt) specifies **Creative Commons Attribution 4.0 International**, copyright 2025 Zhihao Wang and contributors. Its dataset construction, normalization and DeepED implementations are references. That license is separate from this project's MIT license and from the competition data terms. The November 13 transfer, auxiliary-shape and age-specific engines are independently implemented project code.
+
+The supplied source-data statistics do not certify a transformation for the serialized SSP initial states. Official benchmark attribution must not be read as organizer endorsement of the community decoder described below.
+
+## Community methodological references
+
+### Lucas Bruzzone — empirical SSP decoder
+
+Reference: [CarbonGlobe: from 0.142 to 0.060](https://www.kaggle.com/code/lucasbruzzone/carbonglobe-from-0-142-to-0-060), by **Lucas Bruzzone**. The public notebook displayed the **Apache 2.0** license when inspected on November 13, 2026.
+
+This project credits the notebook for the empirical height and AGB decoding hypothesis:
+
+- height = (stored height + 0.900947) / 0.876341;
+- AGB = (stored AGB + 0.401412) / 0.876.
+
+The constants are implemented in this project's own input-decoding functions and evaluated as a frozen hypothesis. They are not an organizer-certified normalization, and no decoder is inferred for the other five channels. The notebook title is its author's title; it is not independent evidence about this project's private score or the methods of leaderboard leaders.
+
+### Robina Mirbahar — age-specific model motivation
+
+Reference: [EcoPhysNet Physics Guided Carbon Cycle Emulator](https://www.kaggle.com/code/robinamirbahar/ecophysnet-physics-guided-carbon-cycle-emulator), by **Robina Mirbahar**, displayed version **14 of 14** and **Apache 2.0** when inspected on November 13, 2026.
+
+The attribution is limited to the idea of fitting target-specific boosted-tree specialists for each of the 15 initial ages. The project's `src/age_specialists_20261113.py` is new, independently written code; no notebook code was copied. Its features, split, hyperparameters, resource limits and evaluation procedure are defined by this project. This work does not adopt the notebook's other decoder constants, physical channel labels or model stages, and does not claim a verified public-leaderboard score for that notebook version.
+
+The auxiliary-profile representation in `src/aux_shape_experiment_20261113.py` is a project experiment. Its numerical positive-affine invariance does not prove the actual encoding used in the test data.
+
+## Software dependencies and historical components
+
+- **holographic-reservoir** ([PyPI](https://pypi.org/project/holographic-reservoir/), Apache 2.0) is Francisco Angulo de Lafuente's reservoir-computing library. The historical reservoir is generated by its `HolographicReservoirModel.__post_init__`. This project batches the state-update rule over sequences on the GPU. The historical port comparison is recorded in `tests/test_hrc_port.py`; that local numerical check is separate from the currently incomplete end-to-end recovery of the selected S1109 ensemble.
+- **pixelflow / pixelflow-rc** (Apache 2.0), by the same author, was considered for spatial coupling. It is not used in the November 13 experiments. The project has not established a reliable mapping of the 6,171 competition sites to the source grid.
+- **NumPy, pandas, SciPy, PyTorch, LightGBM and the Kaggle CLI** retain their respective software licenses. Their installed versions and the code/data fingerprints are recorded with the experimental runs.
+
+Historical S1109 is a signed combination of 24 saved prediction files whose coefficients were adjusted using public-leaderboard scores. That provenance is retained explicitly; its public score is not an independent validation estimate of the ensemble. The new experiments exclude reconstruction of hidden labels and fitting new coefficients to public scores. Full regeneration of S1109 from recovered component weights has not yet been certified.
+
+## Benchmark citation
+
+The author names below follow the [official proceedings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0b82662b6c32e887bb252a74d8cb2d5e-Abstract-Datasets_and_Benchmarks_Track.html) and official repository.
+
+```bibtex
+@inproceedings{wang2025carbonglobe,
+  title = {CarbonGlobe: A Global-Scale, Multi-Decade Dataset and Benchmark for
+           Carbon Forecasting in Forest Ecosystems},
+  author = {Wang, Zhihao and Ma, Lei and Hurtt, George and Jia, Xiaowei and Li, Yanhua
+            and Li, Ruohan and Li, Zhili and Xu, Shuo and Xie, Yiqun},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume = {38},
+  year = {2025}
+}
+```
+
+The [historical README](docs/history/README_20261031.md) is preserved as a dated research record. It does not replace the current status and limitations in [README.md](README.md).
